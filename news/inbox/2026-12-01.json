@@ -1,25 +1,24 @@
 {
  "schema": "afr-inbox-v1",
  "date": "2026-12-01",
- "collected_at": "2026-11-30T19:37:01+00:00",
+ "collected_at": "2026-11-30T20:31:09+00:00",
  "headlines": [
   {
-   "title": "ASX to inch higher; Tesla jumps on report of SpaceX takeover",
+   "title": "ASX set for muted open; Tesla jumps on SpaceX takeover report",
    "url": "https://www.afr.com/markets/equity-markets/asx-live-updates-asx-to-open-lower-ai-stocks-help-wall-street-trim-losses-20261201-p61ild",
    "section": "markets",
    "date": "2026-12-01",
-   "published": "2026-11-30T19:17:09+00:00",
+   "published": "2026-11-30T20:30:20+00:00",
    "codes": [],
    "hints": {
-    "amounts": [
-     "$6.5 billion"
-    ],
+    "amounts": [],
     "names": [
-     "AMCoreWeave",
-     "Meta Anthropic",
+     "AMAustralian",
+     "Anthropic",
      "Australian",
      "Wall Street",
-     "S&P"
+     "S&P",
+     "Index"
     ]
    }
   },
@@ -242,28 +241,6 @@
    }
   },
   {
-   "title": "Wes Maas is at the wrong end of the human centipede",
-   "url": "https://www.afr.com/rear-window/wes-maas-is-at-the-wrong-end-of-the-human-centipede-20261130-p61igz",
-   "section": "rear-window",
-   "date": "2026-11-30",
-   "published": "2026-11-30T09:00:00+00:00",
-   "codes": [
-    "MGH"
-   ],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Wes Maas",
-     "Maas Group",
-     "Everyone",
-     "Arrogant",
-     "Perhaps",
-     "Unnecessary",
-     "Considering"
-    ]
-   }
-  },
-  {
    "title": "Metrics pulls sale of Sydney mega site after offers fall short",
    "url": "https://www.afr.com/property/residential/metrics-pulls-sale-of-sydney-mega-site-after-offers-fall-short-20261130-p61if3",
    "section": "property",
@@ -414,6 +391,27 @@
    }
   },
   {
+   "title": "Wes Maas is at the wrong end of the human centipede",
+   "url": "https://www.afr.com/rear-window/wes-maas-is-at-the-wrong-end-of-the-human-centipede-20261130-p61igz",
+   "section": "rear-window",
+   "date": "2026-11-30",
+   "codes": [
+    "MGH"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Wes Maas",
+     "Maas Group",
+     "Everyone",
+     "Arrogant",
+     "Perhaps",
+     "Unnecessary",
+     "Considering"
+    ]
+   }
+  },
+  {
    "title": "Archibald’s Ben Madsen to forfeit passport to court",
    "url": "https://www.afr.com/rear-window/archibald-s-ben-madsen-to-forfeit-passport-to-court-20261130-p61ieu",
    "section": "rear-window",
@@ -428,27 +426,6 @@
      "Archibald Capital",
      "Ben Madsen",
      "NSW Supreme Court"
-    ]
-   }
-  },
-  {
-   "title": "Albanese is closer to Victoria’s fate than he thinks",
-   "url": "https://www.afr.com/policy/economy/albanese-is-closer-to-victoria-s-fate-than-he-thinks-20261130-p61ibe",
-   "section": "policy",
-   "date": "2026-11-30",
-   "codes": [],
-   "hints": {
-    "amounts": [
-     "5 per cent"
-    ],
-    "names": [
-     "Albanese",
-     "Victoria",
-     "Labor",
-     "Few",
-     "Greens",
-     "Pauline Hanson",
-     "Nation"
     ]
    }
   },
@@ -578,7 +555,7 @@
    }
   },
   {
-   "title": "Melbourne fund takes on Lendlease’s army of short sellers",
+   "title": "The $1.7b fund taking on Lendlease’s army of short sellers",
    "url": "https://www.afr.com/markets/equity-markets/the-1-7b-fund-taking-on-lendlease-s-army-of-short-sellers-20261130-p61ic6",
    "section": "markets",
    "date": "2026-11-30",
@@ -649,6 +626,27 @@
    "codes": [
     "LYC"
    ]
+  },
+  {
+   "title": "Albanese is closer to Victoria’s fate than he thinks",
+   "url": "https://www.afr.com/policy/economy/albanese-is-closer-to-victoria-s-fate-than-he-thinks-20261130-p61ibe",
+   "section": "policy",
+   "date": "2026-11-30",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "5 per cent"
+    ],
+    "names": [
+     "Albanese",
+     "Victoria",
+     "Labor",
+     "Few",
+     "Greens",
+     "Pauline Hanson",
+     "Nation"
+    ]
+   }
   },
   {
    "title": "Labor bans kickbacks for auditors in NDIS crackdown",
