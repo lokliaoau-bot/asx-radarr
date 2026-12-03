@@ -1,8 +1,59 @@
 {
  "schema": "afr-inbox-v1",
  "date": "2026-12-03",
- "collected_at": "2026-12-03T08:00:17+00:00",
+ "collected_at": "2026-12-03T09:27:23+00:00",
  "headlines": [
+  {
+   "title": "Soaring interest rates turn major bank lending rules into battleground",
+   "url": "https://www.afr.com/companies/financial-services/soaring-interest-rates-turn-major-bank-lending-rules-into-battleground-20261203-p61h7h",
+   "section": "companies",
+   "date": "2026-12-03",
+   "published": "2026-12-03T09:00:00+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "7.2 per cent"
+    ],
+    "names": [
+     "Brokers",
+     "Lending"
+    ]
+   }
+  },
+  {
+   "title": "It’s time to let the banks take more risks",
+   "url": "https://www.afr.com/companies/financial-services/it-s-time-to-let-the-banks-take-more-risks-20261203-p61jfj",
+   "section": "companies",
+   "date": "2026-12-03",
+   "published": "2026-12-03T09:00:00+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Forcing",
+     "Australia",
+     "Ironically",
+     "Borrowing",
+     "Australian Prudential Regulation Authority"
+    ]
+   }
+  },
+  {
+   "title": "NAB staff scramble for 380 jobs in spill-and-fill redundancy round",
+   "url": "https://www.afr.com/companies/financial-services/nab-staff-scramble-for-380-jobs-in-spill-and-fill-redundancy-round-20261203-p61jg6",
+   "section": "companies",
+   "date": "2026-12-03",
+   "published": "2026-12-03T09:00:00+00:00",
+   "codes": [
+    "NAB"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "National Australia Bank"
+    ]
+   }
+  },
   {
    "title": "Who’s who at Lachlan Murdoch’s Christmas party",
    "url": "https://www.afr.com/rear-window/who-s-who-at-lachlan-murdoch-s-christmas-party-20261203-p61jh2",
@@ -237,97 +288,22 @@
    }
   },
   {
-   "title": "Behind the green promises, data centres are quietly relying on gas",
-   "url": "https://www.afr.com/policy/energy-and-climate/behind-the-green-promises-data-centres-are-quietly-relying-on-gas-20261203-p61hun",
-   "section": "policy",
-   "date": "2026-12-03",
-   "published": "2026-12-03T05:32:37+00:00",
-   "codes": [
-    "FAR"
-   ],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Far",
-     "Energy Minister Chris Bowen"
-    ]
-   }
-  },
-  {
-   "title": "ASX climbs for sixth straight session; BHP moves on $13.1b copper project",
-   "url": "https://www.afr.com/markets/equity-markets/asx-live-updates-asx-to-open-higher-wall-street-mixed-as-nvidia-drops-20261203-p61jd9",
-   "section": "markets",
-   "date": "2026-12-03",
-   "published": "2026-12-03T05:30:23+00:00",
-   "codes": [
-    "BHP"
-   ],
-   "hints": {
-    "amounts": [
-     "0.6 per cent",
-     "5 per cent"
-    ],
-    "names": [
-     "Australian",
-     "S&P",
-     "Index",
-     "AFR Real Economy Index",
-     "Wall Street",
-     "UBS",
-     "Richard Schellbach"
-    ]
-   }
-  },
-  {
-   "title": "Here’s where Pengana has been buying in the small-caps wreckage",
-   "url": "https://www.afr.com/markets/equity-markets/here-s-where-pengana-has-been-buying-in-the-small-caps-wreckage-20261203-p61jiw",
-   "section": "markets",
-   "date": "2026-12-03",
-   "published": "2026-12-03T05:25:43+00:00",
-   "codes": [
-    "PCG"
-   ],
-   "hints": {
-    "amounts": [
-     "$700 million"
-    ],
-    "names": [
-     "Steve Black",
-     "Pengana",
-     "Are"
-    ]
-   }
-  },
-  {
-   "title": "Healthcare software business InfoMedix checks PE’s pulse",
-   "url": "https://www.afr.com/street-talk/healthcare-software-business-infomedix-checks-pe-s-pulse-20261203-p61jis",
-   "section": "street-talk",
-   "date": "2026-12-03",
-   "published": "2026-12-03T05:25:19+00:00",
-   "codes": [],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Melbourne",
-     "InfoMedix",
-     "Australia",
-     "Getty"
-    ]
-   }
-  },
-  {
-   "title": "Wall Street declares AI rout over, but ASX risks missing out",
-   "url": "https://www.afr.com/markets/equity-markets/wall-street-declares-ai-rout-over-but-asx-risks-missing-out-20261203-p61j7x",
-   "section": "markets",
+   "title": "Oliver Curtis and the Morgans family tree",
+   "url": "https://www.afr.com/rear-window/oliver-curtis-and-the-morgans-family-tree-20261203-p61j8w",
+   "section": "rear-window",
    "date": "2026-12-03",
    "codes": [],
    "hints": {
-    "amounts": [],
+    "amounts": [
+     "$44 billion"
+    ],
     "names": [
-     "Wall Street",
-     "Morgan Stanley",
-     "Mike Wilson",
-     "Nasdaq"
+     "Firmus",
+     "Hyrox",
+     "Brisbane",
+     "Since Oliver Curtis and Firmus",
+     "IPO",
+     "God"
     ]
    }
   },
@@ -351,57 +327,21 @@
    }
   },
   {
-   "title": "Explore the Law Partnership Survey results for the second half of 2026",
-   "url": "https://www.afr.com/companies/professional-services/explore-the-law-partnership-survey-results-for-the-second-half-of-2026-20261203-p61iiz",
-   "section": "companies",
-   "date": "2026-12-03",
-   "codes": [],
-   "hints": {
-    "amounts": [
-     "60 per cent"
-    ],
-    "names": [
-     "Australian Financial Review Law",
-     "Partnership Survey",
-     "Nearly"
-    ]
-   }
-  },
-  {
-   "title": "The ASX’s biggest short is burning hedge funds",
-   "url": "https://www.afr.com/markets/equity-markets/the-asx-s-biggest-short-is-burning-hedge-funds-20261203-p61j1b",
+   "title": "Here’s where Pengana has been buying in the small-caps wreckage",
+   "url": "https://www.afr.com/markets/equity-markets/here-s-where-pengana-has-been-buying-in-the-small-caps-wreckage-20261203-p61jiw",
    "section": "markets",
    "date": "2026-12-03",
    "codes": [
-    "WTC"
+    "PCG"
    ],
    "hints": {
     "amounts": [
-     "75 per cent",
-     "11 per cent"
+     "$700 million"
     ],
     "names": [
-     "WiseTech Global",
-     "Richard White",
-     "Hedge",
-     "WiseTech"
-    ]
-   }
-  },
-  {
-   "title": "Chery accused of pressuring dealers to inflate car sales",
-   "url": "https://www.afr.com/companies/transport/chery-accused-of-pressuring-dealers-to-inflate-car-sales-20261203-p61iqx",
-   "section": "companies",
-   "date": "2026-12-03",
-   "codes": [],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Chinese",
-     "Chery",
-     "Australian Financial Review",
-     "Tom Bestak",
-     "Tiggo"
+     "Steve Black",
+     "Pengana",
+     "Are"
     ]
    }
   },
@@ -463,26 +403,6 @@
      "MidOcean Energy",
      "EIG Partners",
      "Kevin Gallagher"
-    ]
-   }
-  },
-  {
-   "title": "Oliver Curtis and the Morgans family tree",
-   "url": "https://www.afr.com/rear-window/oliver-curtis-and-the-morgans-family-tree-20261203-p61j8w",
-   "section": "rear-window",
-   "date": "2026-12-03",
-   "codes": [],
-   "hints": {
-    "amounts": [
-     "$44 billion"
-    ],
-    "names": [
-     "Firmus",
-     "Hyrox",
-     "Brisbane",
-     "Since Oliver Curtis and Firmus",
-     "IPO",
-     "God"
     ]
    }
   },
@@ -560,6 +480,22 @@
    }
   },
   {
+   "title": "Behind the green promises, data centres are quietly relying on gas",
+   "url": "https://www.afr.com/policy/energy-and-climate/behind-the-green-promises-data-centres-are-quietly-relying-on-gas-20261203-p61hun",
+   "section": "policy",
+   "date": "2026-12-03",
+   "codes": [
+    "FAR"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Far",
+     "Energy Minister Chris Bowen"
+    ]
+   }
+  },
+  {
    "title": "‘World’s biggest gambler’: Forrest fires back at Indigenous leader",
    "url": "https://www.afr.com/companies/mining/fortescue-accused-of-shutting-out-indigenous-landowners-at-pilbara-hub-20261203-p61ikw",
    "section": "companies",
@@ -584,6 +520,23 @@
    }
   },
   {
+   "title": "Chery accused of pressuring dealers to inflate car sales",
+   "url": "https://www.afr.com/companies/transport/chery-accused-of-pressuring-dealers-to-inflate-car-sales-20261203-p61iqx",
+   "section": "companies",
+   "date": "2026-12-03",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Chinese",
+     "Chery",
+     "Australian Financial Review",
+     "Tom Bestak",
+     "Tiggo"
+    ]
+   }
+  },
+  {
    "title": "Monash IVF flags material data breach, puts shares in trading halt",
    "url": "https://www.afr.com/companies/healthcare-and-fitness/monash-ivf-flags-material-data-breach-puts-shares-on-trading-halt-20261203-p61jhj",
    "section": "companies",
@@ -602,39 +555,39 @@
    }
   },
   {
-   "title": "ASIC finds Shaw and Partners leaked client details dozens of times",
-   "url": "https://www.afr.com/companies/financial-services/shaw-and-partners-fined-2-million-for-leaking-client-deals-to-media-20261203-p61jf1",
-   "section": "companies",
+   "title": "Wall Street declares AI rout over, but ASX risks missing out",
+   "url": "https://www.afr.com/markets/equity-markets/wall-street-declares-ai-rout-over-but-asx-risks-missing-out-20261203-p61j7x",
+   "section": "markets",
    "date": "2026-12-03",
    "codes": [],
    "hints": {
-    "amounts": [
-     "$2 million"
-    ],
+    "amounts": [],
     "names": [
-     "Shaw and Partners",
-     "Australian Securities and Investments Commission",
-     "Sydney"
+     "Wall Street",
+     "Morgan Stanley",
+     "Mike Wilson",
+     "Nasdaq"
     ]
    }
   },
   {
-   "title": "NAB, Cerberus circle Humm amid boardroom chaos",
-   "url": "https://www.afr.com/companies/financial-services/nab-cerberus-circle-humm-amid-boardroom-chaos-20261203-p61jgb",
-   "section": "companies",
+   "title": "The ASX’s biggest short is burning hedge funds",
+   "url": "https://www.afr.com/markets/equity-markets/the-asx-s-biggest-short-is-burning-hedge-funds-20261203-p61j1b",
+   "section": "markets",
    "date": "2026-12-03",
    "codes": [
-    "NAB",
-    "HUM"
+    "WTC"
    ],
    "hints": {
-    "amounts": [],
+    "amounts": [
+     "75 per cent",
+     "11 per cent"
+    ],
     "names": [
-     "National Australia Bank",
-     "Humm",
-     "New Zealand",
-     "New York-based",
-     "Cerberus Capital"
+     "WiseTech Global",
+     "Richard White",
+     "Hedge",
+     "WiseTech"
     ]
    }
   },
@@ -660,23 +613,33 @@
    }
   },
   {
+   "title": "ASX climbs for sixth straight session; BHP moves on $13.1b copper project",
+   "url": "https://www.afr.com/markets/equity-markets/asx-live-updates-asx-to-open-higher-wall-street-mixed-as-nvidia-drops-20261203-p61jd9",
+   "section": "markets",
+   "date": "2026-12-03",
+   "codes": [
+    "BHP"
+   ],
+   "hints": {
+    "amounts": [
+     "0.6 per cent",
+     "5 per cent"
+    ],
+    "names": [
+     "Australian",
+     "S&P",
+     "Index",
+     "AFR Real Economy Index",
+     "Wall Street",
+     "UBS",
+     "Richard Schellbach"
+    ]
+   }
+  },
+  {
    "title": "Traders flock to the ASX for $22b index rebalance day",
    "url": "https://www.afr.com/markets/equity-markets/traders-flock-to-the-asx-for-22b-index-rebalance-day-20261201-p61inn",
    "section": "markets",
-   "date": "2026-12-01",
-   "codes": []
-  },
-  {
-   "title": "ASX could outpace Wall Street next year, says Ten Cap",
-   "url": "https://www.afr.com/markets/equity-markets/asx-could-outpace-wall-street-next-year-says-ten-cap-20261201-p61ijk",
-   "section": "markets",
-   "date": "2026-12-01",
-   "codes": []
-  },
-  {
-   "title": "Uni students spend up for a seat in investment banking’s bullpen",
-   "url": "https://www.afr.com/companies/financial-services/uni-students-spend-up-for-a-seat-in-investment-banking-s-bullpen-20261201-p61hn4",
-   "section": "companies",
    "date": "2026-12-01",
    "codes": []
   },
@@ -960,6 +923,22 @@
    "section": "companies",
    "date": "2026-12-01",
    "codes": []
+  },
+  {
+   "title": "Healthcare software business InfoMedix checks PE’s pulse",
+   "url": "https://www.afr.com/street-talk/healthcare-software-business-infomedix-checks-pe-s-pulse-20261203-p61jis",
+   "section": "street-talk",
+   "date": "2026-12-03",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Melbourne",
+     "InfoMedix",
+     "Australia",
+     "Getty"
+    ]
+   }
   },
   {
    "title": "Palisade head of Americas follows ex-colleague to Nasdaq-listed Iren",
@@ -1307,23 +1286,39 @@
    }
   },
   {
-   "title": "The magical maths driving Forrest’s electric truck dream",
-   "url": "https://www.afr.com/companies/energy/the-magical-maths-driving-forrest-s-electric-truck-dream-20261202-p61j03",
+   "title": "Explore the Law Partnership Survey results for the second half of 2026",
+   "url": "https://www.afr.com/companies/professional-services/explore-the-law-partnership-survey-results-for-the-second-half-of-2026-20261203-p61iiz",
    "section": "companies",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "60 per cent"
+    ],
+    "names": [
+     "Australian Financial Review Law",
+     "Partnership Survey",
+     "Nearly"
+    ]
+   }
+  },
+  {
+   "title": "NAB, Cerberus circle Humm amid boardroom chaos",
+   "url": "https://www.afr.com/companies/financial-services/nab-cerberus-circle-humm-amid-boardroom-chaos-20261203-p61jgb",
+   "section": "companies",
+   "date": "2026-12-03",
    "codes": [
-    "FMG"
+    "NAB",
+    "HUM"
    ],
    "hints": {
     "amounts": [],
     "names": [
-     "Forrest",
-     "Fortescue",
-     "Andrew Forrest",
-     "Decarb Unleashed",
-     "Western Australia",
-     "Pilbara",
-     "and Thursday"
+     "National Australia Bank",
+     "Humm",
+     "New Zealand",
+     "New York-based",
+     "Cerberus Capital"
     ]
    }
   },
@@ -1346,6 +1341,23 @@
      "Gold Fields",
      "Elliott Management",
      "Perth"
+    ]
+   }
+  },
+  {
+   "title": "ASIC finds Shaw and Partners leaked client details dozens of times",
+   "url": "https://www.afr.com/companies/financial-services/shaw-and-partners-fined-2-million-for-leaking-client-deals-to-media-20261203-p61jf1",
+   "section": "companies",
+   "date": "2026-12-03",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$2 million"
+    ],
+    "names": [
+     "Shaw and Partners",
+     "Australian Securities and Investments Commission",
+     "Sydney"
     ]
    }
   },
@@ -1384,22 +1396,6 @@
      "Australian Medical Association",
      "Bupa",
      "Medibank Private"
-    ]
-   }
-  },
-  {
-   "title": "Former CSL chief Perreault backs Brisbane biotech",
-   "url": "https://www.afr.com/companies/healthcare-and-fitness/former-csl-chief-perreault-backs-brisbane-biotech-20261202-p61itt",
-   "section": "companies",
-   "date": "2026-12-02",
-   "codes": [
-    "CSL"
-   ],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Former CSL",
-     "Paul Perreault"
     ]
    }
   },
@@ -1475,15 +1471,6 @@
    }
   },
   {
-   "title": "Humm founder accused of depressing share price for takeover offer",
-   "url": "https://www.afr.com/companies/financial-services/humm-founder-accused-of-depressing-share-price-for-takeover-offer-20261201-p61ic5",
-   "section": "companies",
-   "date": "2026-12-01",
-   "codes": [
-    "HUM"
-   ]
-  },
-  {
    "title": "BHP farewells ex-CEO Mike Henry with $60m package",
    "url": "https://www.afr.com/companies/mining/bhp-farewells-ex-ceo-mike-henry-with-60m-package-20261201-p61ifz",
    "section": "companies",
@@ -1500,6 +1487,27 @@
    "codes": [
     "SLX"
    ]
+  },
+  {
+   "title": "The magical maths driving Forrest’s electric truck dream",
+   "url": "https://www.afr.com/companies/energy/the-magical-maths-driving-forrest-s-electric-truck-dream-20261202-p61j03",
+   "section": "companies",
+   "date": "2026-12-02",
+   "codes": [
+    "FMG"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Forrest",
+     "Fortescue",
+     "Andrew Forrest",
+     "Decarb Unleashed",
+     "Western Australia",
+     "Pilbara",
+     "and Thursday"
+    ]
+   }
   },
   {
    "title": "Offshore raider’s $4.5b splurge puts Santos break-up in play",
@@ -1551,6 +1559,22 @@
    "codes": [
     "MGH"
    ]
+  },
+  {
+   "title": "Former CSL chief Perreault backs Brisbane biotech",
+   "url": "https://www.afr.com/companies/healthcare-and-fitness/former-csl-chief-perreault-backs-brisbane-biotech-20261202-p61itt",
+   "section": "companies",
+   "date": "2026-12-02",
+   "codes": [
+    "CSL"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Former CSL",
+     "Paul Perreault"
+    ]
+   }
   },
   {
    "title": "Ramsay pledges earnings growth until 2030 as hospitalisations rise",
@@ -1912,6 +1936,13 @@
    }
   },
   {
+   "title": "ASX could outpace Wall Street next year, says Ten Cap",
+   "url": "https://www.afr.com/markets/equity-markets/asx-could-outpace-wall-street-next-year-says-ten-cap-20261201-p61ijk",
+   "section": "markets",
+   "date": "2026-12-01",
+   "codes": []
+  },
+  {
    "title": "ASX closes 0.8pc higher; DroneShield jumps on US defence orders",
    "url": "https://www.afr.com/markets/equity-markets/asx-live-updates-asx-to-open-lower-ai-stocks-help-wall-street-trim-losses-20261201-p61ild",
    "section": "markets",
@@ -2237,6 +2268,22 @@
    "section": "property",
    "date": "2026-12-01",
    "codes": []
+  },
+  {
+   "title": "Uni students spend up for a seat in investment banking’s bullpen",
+   "url": "https://www.afr.com/companies/financial-services/uni-students-spend-up-for-a-seat-in-investment-banking-s-bullpen-20261201-p61hn4",
+   "section": "companies",
+   "date": "2026-12-01",
+   "codes": []
+  },
+  {
+   "title": "Humm founder accused of depressing share price for takeover offer",
+   "url": "https://www.afr.com/companies/financial-services/humm-founder-accused-of-depressing-share-price-for-takeover-offer-20261201-p61ic5",
+   "section": "companies",
+   "date": "2026-12-01",
+   "codes": [
+    "HUM"
+   ]
   }
  ],
  "index": {
