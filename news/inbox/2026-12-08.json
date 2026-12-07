@@ -1,8 +1,35 @@
 {
  "schema": "afr-inbox-v1",
  "date": "2026-12-08",
- "collected_at": "2026-12-07T20:00:55+00:00",
+ "collected_at": "2026-12-07T21:01:01+00:00",
  "headlines": [
+  {
+   "title": "ASX poised to defy Wall Street sell-off; RBA tipped to hold rates",
+   "url": "https://www.afr.com/markets/equity-markets/asx-poised-to-defy-wall-street-selling-pressure-20261208-p61kjz",
+   "section": "markets",
+   "date": "2026-12-08",
+   "published": "2026-12-07T20:56:23+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "0.4 per cent",
+     "1.3 per cent",
+     "10 per cent",
+     "2.5 per cent",
+     "6.3 per cent"
+    ],
+    "names": [
+     "WiseTech",
+     "Richard White",
+     "Australian",
+     "New York",
+     "SpaceX and Tesla",
+     "Nvidia",
+     "AEDT",
+     "All"
+    ]
+   }
+  },
   {
    "title": "Glencore reopens door for merger deals despite failure of Rio talks",
    "url": "https://www.afr.com/companies/mining/glencore-reopens-door-for-merger-deals-despite-failure-of-rio-talks-20261208-p61kjy",
@@ -20,6 +47,7 @@
      "Mining",
      "Glencore",
      "Rio Tinto",
+     "AEDT",
      "Gary Nagle",
      "Australian"
     ]
@@ -231,33 +259,6 @@
      "Westpac",
      "Anthony Miller",
      "Chanticleer CEO"
-    ]
-   }
-  },
-  {
-   "title": "ASX poised to defy Wall Street selling pressure",
-   "url": "https://www.afr.com/markets/equity-markets/asx-poised-to-defy-wall-street-selling-pressure-20261208-p61kjz",
-   "section": "markets",
-   "date": "2026-12-08",
-   "published": "2026-12-07T17:45:53+00:00",
-   "codes": [],
-   "hints": {
-    "amounts": [
-     "0.4 per cent",
-     "1.3 per cent",
-     "10.7 per cent",
-     "2 per cent",
-     "6.8 per cent"
-    ],
-    "names": [
-     "AMInvestors",
-     "Santa",
-     "Yardeni Share",
-     "Australian",
-     "New York",
-     "SpaceX and Tesla",
-     "Nvidia",
-     "AEDT"
     ]
    }
   },
