@@ -1,7 +1,7 @@
 {
  "schema": "afr-inbox-v1",
  "date": "2026-12-09",
- "collected_at": "2026-12-08T18:55:14+00:00",
+ "collected_at": "2026-12-08T19:47:57+00:00",
  "headlines": [
   {
    "title": "Top earners’ share bonuses to take a hit as 50pc CGT discount ends",
@@ -167,28 +167,23 @@
    "section": "markets",
    "date": "2026-12-09",
    "published": "2026-12-08T17:30:56+00:00",
-   "codes": [
-    "BOQ"
-   ],
+   "codes": [],
    "hints": {
-    "amounts": [
-     "3 per cent",
-     "0.3 per cent"
-    ],
+    "amounts": [],
     "names": [
+     "AMVanguard",
+     "Hirt",
+     "Fed",
+     "Wall St",
      "Megaspeed",
      "Nvidia AI",
      "China",
-     "Australian",
-     "Federal Reserve",
-     "Fed",
-     "AEDT",
-     "Today"
+     "Australian"
     ]
    }
   },
   {
-   "title": "‘Enormous peril’: Microsoft says frontier AI too risky for public use",
+   "title": "‘Enormous peril’: Microsoft warns frontier AI too risky for public use",
    "url": "https://www.afr.com/technology/enormous-peril-microsoft-says-frontier-ai-too-risky-for-public-use-20261209-p61kvo",
    "section": "technology",
    "date": "2026-12-09",
@@ -618,6 +613,25 @@
      "Zip US",
      "Nasdaq",
      "Having"
+    ]
+   }
+  },
+  {
+   "title": "The RBA has held rates. But I fear there is tightening ahead in 2027",
+   "url": "https://www.afr.com/policy/economy/the-rba-will-hold-rates-but-i-fear-there-is-tightening-ahead-in-2027-20261208-p61jur",
+   "section": "policy",
+   "date": "2026-12-08",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "2 per cent",
+     "3 per cent",
+     "3.6 per cent"
+    ],
+    "names": [
+     "RBA",
+     "Australia",
+     "Reserve Bank"
     ]
    }
   },
@@ -1485,25 +1499,6 @@
      "Westpac",
      "Anthony Miller",
      "Chanticleer CEO"
-    ]
-   }
-  },
-  {
-   "title": "The RBA has held rates. But I fear there is tightening ahead in 2027",
-   "url": "https://www.afr.com/policy/economy/the-rba-will-hold-rates-but-i-fear-there-is-tightening-ahead-in-2027-20261208-p61jur",
-   "section": "policy",
-   "date": "2026-12-08",
-   "codes": [],
-   "hints": {
-    "amounts": [
-     "2 per cent",
-     "3 per cent",
-     "3.6 per cent"
-    ],
-    "names": [
-     "RBA",
-     "Australia",
-     "Reserve Bank"
     ]
    }
   },
