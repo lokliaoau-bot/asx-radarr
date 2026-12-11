@@ -1,10 +1,10 @@
 {
  "collect": {
-  "at": "2026-12-11T00:41:52+00:00",
+  "at": "2026-12-11T23:48:55+00:00",
   "ok": true,
-  "info": "/home/runner/work/asx-radarr/asx-radarr/news/inbox/2026-12-11.json：AFR 标题 149 条（Street Talk 17 条，带线索 59 条），行情 166 只，ASX 200 {'code': 'XJO', 'pct': -1.65, 'close': 8934.0996}",
-  "date": "2026-12-11",
-  "run": "https://github.com/lokliaoau-bot/asx-radarr/actions/runs/48683689002"
+  "info": "/home/runner/work/asx-radarr/asx-radarr/news/inbox/2026-12-12.json：AFR 标题 125 条（Street Talk 11 条，带线索 36 条），行情 0 只，ASX 200 None",
+  "date": "2026-12-12",
+  "run": "https://github.com/lokliaoau-bot/asx-radarr/actions/runs/48900833583"
  },
  "intake": {
   "at": "2026-10-30T07:09:35+00:00",
