@@ -1,31 +1,93 @@
 {
  "schema": "afr-inbox-v1",
  "date": "2026-12-15",
- "collected_at": "2026-12-15T02:24:34+00:00",
+ "collected_at": "2026-12-15T04:03:18+00:00",
  "headlines": [
+  {
+   "title": "Santos’ top shareholder gets fresh US firepower with fund buyout",
+   "url": "https://www.afr.com/companies/energy/santos-big-new-investor-eig-bought-by-californian-fund-20261215-p61mgq",
+   "section": "companies",
+   "date": "2026-12-15",
+   "published": "2026-12-15T03:47:40+00:00",
+   "codes": [
+    "STO"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Santos",
+     "MidOcean Energy",
+     "Australian",
+     "AEDT",
+     "MidOcean",
+     "EIG Partners",
+     "HRTG Partners",
+     "Californian"
+    ]
+   }
+  },
+  {
+   "title": "Australia’s reliance on income taxes world’s second-highest as GST lags",
+   "url": "https://www.afr.com/policy/tax-and-super/australia-s-reliance-on-income-taxes-world-s-second-highest-as-gst-lags-20261215-p61mj5",
+   "section": "policy",
+   "date": "2026-12-15",
+   "published": "2026-12-15T03:34:37+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "61 per cent",
+     "10 per cent"
+    ],
+    "names": [
+     "Australia",
+     "Organisation",
+     "Economic Co-operation and Development",
+     "Australians",
+     "OECD"
+    ]
+   }
+  },
   {
    "title": "ASX falls; Macquarie Technology rallies on Anthropic deal",
    "url": "https://www.afr.com/markets/equity-markets/asx-to-slip-a-drops-with-oracle-s-results-awaited-20261215-p61mfm",
    "section": "markets",
    "date": "2026-12-15",
-   "published": "2026-12-15T02:21:52+00:00",
+   "published": "2026-12-15T03:32:48+00:00",
    "codes": [
-    "MAQ"
+    "MAQ",
+    "NXT"
    ],
    "hints": {
     "amounts": [
-     "0.3 per cent",
-     "0.1 per cent"
+     "$1.2"
     ],
     "names": [
-     "Anthropic",
-     "Macquarie Technology Korean",
-     "Oracle",
-     "Australian",
-     "Wall Street",
-     "S&P",
-     "Index",
-     "AEDT"
+     "NextDC",
+     "Copper",
+     "Fed",
+     "Gold",
+     "Australian"
+    ]
+   }
+  },
+  {
+   "title": "Perennial Value backs Perth-based robotics biz ahead of 2028 exit",
+   "url": "https://www.afr.com/street-talk/perennial-value-backs-perth-based-robotics-biz-ahead-of-2028-exit-20261215-p61m1i",
+   "section": "street-talk",
+   "date": "2026-12-15",
+   "published": "2026-12-15T02:30:24+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$10.5 million",
+     "$3.68 million"
+    ],
+    "names": [
+     "Nexxis",
+     "Perennial Value",
+     "Perennial",
+     "Andrew Smith",
+     "Jason De Silveira"
     ]
    }
   },
@@ -49,7 +111,7 @@
    }
   },
   {
-   "title": "Fink says mortgage market’s ‘negative feedback loop’ hurting Australia",
+   "title": "BlackRock’s Fink says variable interest rates are hurting Australia",
    "url": "https://www.afr.com/companies/financial-services/fink-says-mortgage-market-s-negative-feedback-loop-hurting-australia-20261215-p61mkj",
    "section": "companies",
    "date": "2026-12-15",
@@ -214,7 +276,6 @@
    "url": "https://www.afr.com/companies/retail/carrots-and-ham-fill-woolworths-shelves-as-milk-runs-low-20261215-p61m7v",
    "section": "companies",
    "date": "2026-12-15",
-   "published": "2026-12-14T22:00:00+00:00",
    "codes": [
     "WOW"
    ],
@@ -226,46 +287,6 @@
      "Sunshine Coast",
      "Tony Wilds",
      "Woolworths"
-    ]
-   }
-  },
-  {
-   "title": "When business growth outpaces the systems behind it",
-   "url": "https://www.afr.com/technology/when-business-growth-outpaces-the-systems-behind-it-20261215-p61l0i",
-   "section": "technology",
-   "date": "2026-12-15",
-   "published": "2026-12-14T21:55:00+00:00",
-   "codes": [],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Nine",
-     "Hiring",
-     "Charlie Hutchinson",
-     "Asia Pacific and Japan",
-     "Appian",
-     "Stock"
-    ]
-   }
-  },
-  {
-   "title": "Santos’ big new investor EIG bought by Californian fund",
-   "url": "https://www.afr.com/companies/energy/santos-big-new-investor-eig-bought-by-californian-fund-20261215-p61mgq",
-   "section": "companies",
-   "date": "2026-12-15",
-   "codes": [
-    "STO"
-   ],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Santos",
-     "MidOcean Energy",
-     "Australian",
-     "MidOcean",
-     "EIG Partners",
-     "HRTG Partners",
-     "Sequoia Heritage"
     ]
    }
   },
@@ -288,23 +309,6 @@
      "Melbourne",
      "Mordialloc",
      "Australian Financial ReviewThe Daily"
-    ]
-   }
-  },
-  {
-   "title": "At 71 storeys, this could be Australia’s tallest prefab tower",
-   "url": "https://www.afr.com/property/commercial/at-71-storeys-this-could-be-australia-s-tallest-prefab-tower-20261215-p61koh",
-   "section": "property",
-   "date": "2026-12-15",
-   "codes": [],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Parramatta",
-     "Sydney",
-     "Property",
-     "Freecity",
-     "Macquarie Park"
     ]
    }
   },
@@ -353,25 +357,6 @@
      "Titan Minerals",
      "Tribeca Investment Partners",
      "Oscar Colman"
-    ]
-   }
-  },
-  {
-   "title": "Quadrant in talks to buy Ellerston’s stake in insurance premium funder",
-   "url": "https://www.afr.com/street-talk/quadrant-in-talks-to-buy-ellerston-s-stake-in-insurance-premium-funder-20261214-p61m8l",
-   "section": "street-talk",
-   "date": "2026-12-14",
-   "codes": [],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Queensland",
-     "Attvest Finance",
-     "Quadrant Private Equity",
-     "Ellerston Capital",
-     "People",
-     "Attvest",
-     "Johan Steyn"
     ]
    }
   },
@@ -891,6 +876,25 @@
    }
   },
   {
+   "title": "Quadrant in talks to buy Ellerston’s stake in insurance premium funder",
+   "url": "https://www.afr.com/street-talk/quadrant-in-talks-to-buy-ellerston-s-stake-in-insurance-premium-funder-20261214-p61m8l",
+   "section": "street-talk",
+   "date": "2026-12-14",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Queensland",
+     "Attvest Finance",
+     "Quadrant Private Equity",
+     "Ellerston Capital",
+     "People",
+     "Attvest",
+     "Johan Steyn"
+    ]
+   }
+  },
+  {
    "title": "BlackRock joins Temasek, Boyu in $1.2b clinical trial giant buyout",
    "url": "https://www.afr.com/street-talk/blackrock-joins-temasek-boyu-in-1-2b-clinical-trial-giant-buyout-20261214-p61mb6",
    "section": "street-talk",
@@ -1076,8 +1080,7 @@
      "Labor",
      "National Disability Insurance Scheme",
      "National Disability Services",
-     "NDIS",
-     "Correcting"
+     "NDIS"
     ]
    }
   },
@@ -1156,26 +1159,6 @@
    }
   },
   {
-   "title": "Treasury to assess concerns over Tax Practitioners Board’s KPMG probe",
-   "url": "https://www.afr.com/companies/professional-services/treasury-to-assess-concerns-over-tax-practitioners-board-s-kpmg-probe-20261214-p61iqt",
-   "section": "companies",
-   "date": "2026-12-14",
-   "codes": [],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Assistant Treasurer Daniel Mulino",
-     "Treasury",
-     "Tax Practitioners Board",
-     "KPMG",
-     "Peter",
-     "Cure",
-     "Internal Tax Practitioners Board",
-     "Australian Financial Review"
-    ]
-   }
-  },
-  {
    "title": "Modernising the banking core without losing stability",
    "url": "https://www.afr.com/companies/financial-services/modernising-the-banking-core-without-losing-stability-20261214-p61j8m",
    "section": "companies",
@@ -1223,6 +1206,26 @@
    "codes": [
     "WOW"
    ]
+  },
+  {
+   "title": "Treasury to assess concerns over Tax Practitioners Board’s KPMG probe",
+   "url": "https://www.afr.com/companies/professional-services/treasury-to-assess-concerns-over-tax-practitioners-board-s-kpmg-probe-20261214-p61iqt",
+   "section": "companies",
+   "date": "2026-12-14",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Assistant Treasurer Daniel Mulino",
+     "Treasury",
+     "Tax Practitioners Board",
+     "KPMG",
+     "Peter",
+     "Cure",
+     "Internal Tax Practitioners Board",
+     "Australian Financial Review"
+    ]
+   }
   },
   {
    "title": "Calls for new watchdog after class action funder sued for alleged lies",
@@ -1337,6 +1340,24 @@
    }
   },
   {
+   "title": "When business growth outpaces the systems behind it",
+   "url": "https://www.afr.com/technology/when-business-growth-outpaces-the-systems-behind-it-20261215-p61l0i",
+   "section": "technology",
+   "date": "2026-12-15",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Nine",
+     "Hiring",
+     "Charlie Hutchinson",
+     "Asia Pacific and Japan",
+     "Appian",
+     "Stock"
+    ]
+   }
+  },
+  {
    "title": "As AI accelerates, closing the vulnerability gap becomes essential",
    "url": "https://www.afr.com/technology/as-ai-accelerates-closing-the-vulnerability-gap-becomes-essential-20261214-p61kzl",
    "section": "technology",
@@ -1352,87 +1373,104 @@
      "Stock"
     ]
    }
+  },
+  {
+   "title": "At 71 storeys, this could be Australia’s tallest prefab tower",
+   "url": "https://www.afr.com/property/commercial/at-71-storeys-this-could-be-australia-s-tallest-prefab-tower-20261215-p61koh",
+   "section": "property",
+   "date": "2026-12-15",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Parramatta",
+     "Sydney",
+     "Property",
+     "Freecity",
+     "Macquarie Park"
+    ]
+   }
   }
  ],
  "index": {
   "code": "XJO",
-  "pct": -0.36,
-  "close": 8843.0996
+  "pct": -0.23,
+  "close": 8844.9004
  },
  "moves": {
   "A2M": {
-   "pct": 4.41,
-   "close": 5.805,
+   "pct": 5.31,
+   "close": 5.855,
    "halted": false
   },
   "AGL": {
-   "pct": 0.93,
-   "close": 9.245,
+   "pct": 1.31,
+   "close": 9.28,
    "halted": false
   },
   "AIA": {
-   "pct": -0.4,
-   "close": 7.48,
+   "pct": -0.07,
+   "close": 7.505,
    "halted": false
   },
   "ALL": {
-   "pct": 1.95,
-   "close": 68.48,
+   "pct": 1.01,
+   "close": 67.85,
    "halted": false
   },
   "ALQ": {
-   "pct": -0.03,
-   "close": 16.855,
+   "pct": 0.39,
+   "close": 16.925,
    "halted": false
   },
   "ALX": {
-   "pct": 2.87,
-   "close": 4.3,
+   "pct": 2.63,
+   "close": 4.29,
    "halted": false
   },
   "AMC": {
-   "pct": -0.36,
-   "close": 65.695,
+   "pct": -0.14,
+   "close": 65.835,
    "halted": false
   },
   "AMP": {
-   "pct": -0.24,
-   "close": 2.045,
+   "pct": 0.49,
+   "close": 2.06,
    "halted": false
   },
   "ANN": {
-   "pct": 0.96,
-   "close": 46.575,
+   "pct": 1.0,
+   "close": 46.59,
    "halted": false
   },
   "ANZ": {
-   "pct": -1.08,
-   "close": 38.165,
+   "pct": -1.71,
+   "close": 37.92,
    "halted": false
   },
   "APA": {
-   "pct": -8.0,
-   "close": 10.58,
+   "pct": -7.91,
+   "close": 10.59,
    "halted": false
   },
   "APX": {
-   "pct": -0.31,
-   "close": 1.625,
+   "pct": 0.31,
+   "close": 1.635,
    "halted": false
   },
   "ARB": {
-   "pct": 1.62,
-   "close": 18.24,
+   "pct": 1.78,
+   "close": 18.27,
    "halted": false
   },
   "ARF": {
-   "pct": 1.34,
-   "close": 3.02,
+   "pct": 1.17,
+   "close": 3.015,
    "halted": false
   },
   "ASX": {
-   "pct": 1.33,
-   "close": 70.04,
+   "pct": 0.93,
+   "close": 69.76,
    "halted": false
   },
   "AX1": {
@@ -1441,33 +1479,33 @@
    "halted": false
   },
   "BEN": {
-   "pct": -0.68,
-   "close": 10.24,
+   "pct": -1.07,
+   "close": 10.2,
    "halted": false
   },
   "BGA": {
-   "pct": -2.19,
-   "close": 6.69,
+   "pct": -1.83,
+   "close": 6.715,
    "halted": false
   },
   "BHP": {
-   "pct": -1.88,
-   "close": 55.155,
+   "pct": -1.16,
+   "close": 55.56,
    "halted": false
   },
   "BJY": {
-   "pct": -2.37,
-   "close": 8.24,
+   "pct": -3.02,
+   "close": 8.185,
    "halted": false
   },
   "BOE": {
-   "pct": 4.62,
-   "close": 1.585,
+   "pct": 4.29,
+   "close": 1.58,
    "halted": false
   },
   "BOQ": {
-   "pct": -0.07,
-   "close": 7.025,
+   "pct": -0.5,
+   "close": 6.995,
    "halted": false
   },
   "BPT": {
@@ -1476,43 +1514,43 @@
    "halted": false
   },
   "BRG": {
-   "pct": 1.05,
-   "close": 29.87,
+   "pct": 0.74,
+   "close": 29.78,
    "halted": false
   },
   "BSL": {
-   "pct": 2.01,
-   "close": 33.01,
+   "pct": 1.79,
+   "close": 32.94,
    "halted": false
   },
   "BXB": {
-   "pct": 0.82,
-   "close": 23.35,
+   "pct": 0.8,
+   "close": 23.345,
    "halted": false
   },
   "CAR": {
-   "pct": 1.21,
-   "close": 27.65,
+   "pct": 0.75,
+   "close": 27.525,
    "halted": false
   },
   "CBA": {
-   "pct": -1.25,
-   "close": 165.51,
+   "pct": -1.5,
+   "close": 165.1,
    "halted": false
   },
   "CGF": {
-   "pct": -0.21,
-   "close": 11.605,
+   "pct": -0.43,
+   "close": 11.58,
    "halted": false
   },
   "CHC": {
-   "pct": -0.99,
-   "close": 20.575,
+   "pct": -0.48,
+   "close": 20.68,
    "halted": false
   },
   "CHN": {
-   "pct": -2.66,
-   "close": 0.915,
+   "pct": -2.13,
+   "close": 0.92,
    "halted": false
   },
   "CIP": {
@@ -1521,38 +1559,38 @@
    "halted": false
   },
   "CMM": {
-   "pct": 1.5,
-   "close": 15.205,
+   "pct": 2.7,
+   "close": 15.385,
    "halted": false
   },
   "COH": {
-   "pct": 1.99,
-   "close": 163.75,
+   "pct": 1.57,
+   "close": 163.08,
    "halted": false
   },
   "COL": {
-   "pct": 1.92,
-   "close": 23.34,
+   "pct": 1.77,
+   "close": 23.305,
    "halted": false
   },
   "CPU": {
-   "pct": 1.44,
-   "close": 49.21,
+   "pct": 1.32,
+   "close": 49.15,
    "halted": false
   },
   "CQR": {
-   "pct": 0.6,
-   "close": 4.175,
+   "pct": 0.36,
+   "close": 4.165,
    "halted": false
   },
   "CSL": {
-   "pct": -0.13,
-   "close": 193.97,
+   "pct": -0.5,
+   "close": 193.25,
    "halted": false
   },
   "CTD": {
-   "pct": -1.22,
-   "close": 4.87,
+   "pct": -2.03,
+   "close": 4.83,
    "halted": false
   },
   "CU6": {
@@ -1561,113 +1599,113 @@
    "halted": false
   },
   "CWY": {
-   "pct": 0.33,
-   "close": 3.03,
+   "pct": 0.17,
+   "close": 3.025,
    "halted": false
   },
   "DMP": {
-   "pct": 1.99,
-   "close": 25.15,
+   "pct": 0.97,
+   "close": 24.9,
    "halted": false
   },
   "DOW": {
-   "pct": 0.19,
-   "close": 7.795,
+   "pct": 0.06,
+   "close": 7.785,
    "halted": false
   },
   "DTL": {
-   "pct": 3.15,
-   "close": 17.01,
+   "pct": 2.97,
+   "close": 16.98,
    "halted": false
   },
   "DXS": {
-   "pct": 0.7,
-   "close": 6.455,
+   "pct": 0.62,
+   "close": 6.45,
    "halted": false
   },
   "DYL": {
-   "pct": 0.94,
-   "close": 0.752,
+   "pct": 2.68,
+   "close": 0.765,
    "halted": false
   },
   "EBO": {
-   "pct": 0.87,
-   "close": 18.54,
+   "pct": 0.98,
+   "close": 18.56,
    "halted": false
   },
   "EDV": {
-   "pct": 0.97,
-   "close": 3.13,
+   "pct": 1.29,
+   "close": 3.14,
    "halted": false
   },
   "ELD": {
-   "pct": 0.49,
-   "close": 7.165,
+   "pct": 0.42,
+   "close": 7.16,
    "halted": false
   },
   "EVN": {
-   "pct": -0.44,
-   "close": 12.495,
+   "pct": 0.56,
+   "close": 12.62,
    "halted": false
   },
   "EVT": {
-   "pct": 0.61,
-   "close": 15.765,
+   "pct": -0.13,
+   "close": 15.65,
    "halted": false
   },
   "FLT": {
-   "pct": 1.6,
-   "close": 11.145,
+   "pct": 2.05,
+   "close": 11.195,
    "halted": false
   },
   "FMG": {
-   "pct": 1.23,
-   "close": 13.535,
+   "pct": 2.13,
+   "close": 13.655,
    "halted": false
   },
   "GMD": {
-   "pct": 0.39,
-   "close": 7.73,
+   "pct": 1.04,
+   "close": 7.78,
    "halted": false
   },
   "GMG": {
-   "pct": 3.17,
-   "close": 28.155,
+   "pct": 4.1,
+   "close": 28.41,
    "halted": false
   },
   "GNC": {
-   "pct": 0.78,
-   "close": 6.47,
+   "pct": -0.16,
+   "close": 6.41,
    "halted": false
   },
   "GPT": {
-   "pct": 0.51,
-   "close": 4.925,
+   "pct": 0.2,
+   "close": 4.91,
    "halted": false
   },
   "GQG": {
-   "pct": -3.33,
-   "close": 0.435,
+   "pct": -4.44,
+   "close": 0.43,
    "halted": false
   },
   "HLI": {
-   "pct": 0.56,
-   "close": 4.495,
+   "pct": 0.45,
+   "close": 4.49,
    "halted": false
   },
   "HMC": {
-   "pct": 0.92,
-   "close": 3.3,
+   "pct": 1.22,
+   "close": 3.31,
    "halted": false
   },
   "HSN": {
-   "pct": 0.53,
-   "close": 3.77,
+   "pct": 1.6,
+   "close": 3.81,
    "halted": false
   },
   "HUB": {
-   "pct": -0.71,
-   "close": 68.72,
+   "pct": -1.25,
+   "close": 68.345,
    "halted": false
   },
   "HVN": {
@@ -1676,103 +1714,98 @@
    "halted": false
   },
   "IAG": {
-   "pct": -0.44,
-   "close": 9.1,
+   "pct": -0.38,
+   "close": 9.105,
    "halted": false
   },
   "IDX": {
-   "pct": 1.47,
-   "close": 1.725,
+   "pct": 0.88,
+   "close": 1.715,
    "halted": false
   },
   "IFT": {
-   "pct": 1.99,
-   "close": 11.28,
+   "pct": 1.9,
+   "close": 11.27,
    "halted": false
   },
   "IGO": {
-   "pct": -0.98,
-   "close": 4.565,
+   "pct": 0.11,
+   "close": 4.615,
    "halted": false
   },
   "ILU": {
-   "pct": -1.85,
-   "close": 5.82,
+   "pct": -0.42,
+   "close": 5.905,
    "halted": false
   },
   "IMU": {
-   "pct": -3.45,
-   "close": 0.028,
-   "halted": false
-  },
-  "ING": {
-   "pct": -9.67,
-   "close": 1.915,
+   "pct": -6.9,
+   "close": 0.027,
    "halted": false
   },
   "IPH": {
-   "pct": 0.0,
-   "close": 3.64,
+   "pct": -0.55,
+   "close": 3.62,
    "halted": false
   },
   "IRE": {
-   "pct": 2.09,
-   "close": 5.85,
+   "pct": 2.36,
+   "close": 5.865,
    "halted": false
   },
   "JBH": {
-   "pct": 1.1,
-   "close": 70.51,
+   "pct": 1.08,
+   "close": 70.49,
    "halted": false
   },
   "JHX": {
-   "pct": -1.09,
-   "close": 39.06,
+   "pct": -0.79,
+   "close": 39.18,
    "halted": false
   },
   "KAR": {
-   "pct": 0.35,
-   "close": 1.425,
+   "pct": -0.56,
+   "close": 1.412,
    "halted": false
   },
   "LLC": {
-   "pct": 1.04,
-   "close": 1.657,
+   "pct": 1.34,
+   "close": 1.662,
    "halted": false
   },
   "LNW": {
-   "pct": 3.08,
-   "close": 122.93,
+   "pct": 3.02,
+   "close": 122.865,
    "halted": false
   },
   "LOV": {
-   "pct": 1.44,
-   "close": 27.38,
+   "pct": 1.35,
+   "close": 27.355,
    "halted": false
   },
   "LTR": {
-   "pct": -2.83,
-   "close": 0.515,
+   "pct": -0.94,
+   "close": 0.525,
    "halted": false
   },
   "LYC": {
-   "pct": -4.86,
-   "close": 14.575,
+   "pct": -2.22,
+   "close": 14.98,
    "halted": false
   },
   "MAQ": {
-   "pct": 21.92,
-   "close": 60.96,
+   "pct": 22.32,
+   "close": 61.16,
    "halted": false
   },
   "MCY": {
-   "pct": 4.07,
-   "close": 5.88,
+   "pct": 3.19,
+   "close": 5.83,
    "halted": false
   },
   "MGH": {
-   "pct": -5.73,
-   "close": 3.62,
+   "pct": -4.43,
+   "close": 3.67,
    "halted": false
   },
   "MGR": {
@@ -1781,38 +1814,33 @@
    "halted": false
   },
   "MIN": {
-   "pct": -1.36,
-   "close": 39.87,
+   "pct": -0.87,
+   "close": 40.07,
    "halted": false
   },
   "MND": {
-   "pct": -1.12,
-   "close": 33.945,
+   "pct": -1.3,
+   "close": 33.885,
    "halted": false
   },
   "MP1": {
-   "pct": -0.38,
-   "close": 13.09,
+   "pct": 0.38,
+   "close": 13.19,
    "halted": false
   },
   "MPL": {
-   "pct": 0.0,
-   "close": 5.28,
-   "halted": false
-  },
-  "MQG": {
-   "pct": -1.7,
-   "close": 225.31,
+   "pct": -0.19,
+   "close": 5.27,
    "halted": false
   },
   "MSB": {
-   "pct": 4.1,
-   "close": 1.702,
+   "pct": 4.4,
+   "close": 1.707,
    "halted": false
   },
   "MTS": {
-   "pct": 1.71,
-   "close": 2.97,
+   "pct": 1.54,
+   "close": 2.965,
    "halted": false
   },
   "MVF": {
@@ -1821,18 +1849,18 @@
    "halted": false
   },
   "MYR": {
-   "pct": -1.62,
-   "close": 0.182,
+   "pct": 0.0,
+   "close": 0.185,
    "halted": false
   },
   "NAB": {
-   "pct": -1.77,
-   "close": 36.05,
+   "pct": -2.15,
+   "close": 35.91,
    "halted": false
   },
   "NAN": {
-   "pct": -0.8,
-   "close": 3.105,
+   "pct": -0.48,
+   "close": 3.115,
    "halted": false
   },
   "NCK": {
@@ -1841,73 +1869,73 @@
    "halted": false
   },
   "NEC": {
-   "pct": 1.33,
-   "close": 0.917,
+   "pct": 1.1,
+   "close": 0.915,
    "halted": false
   },
   "NEU": {
-   "pct": 3.37,
-   "close": 20.85,
+   "pct": 3.77,
+   "close": 20.93,
    "halted": false
   },
   "NHC": {
-   "pct": 1.44,
-   "close": 5.65,
+   "pct": 1.26,
+   "close": 5.64,
    "halted": false
   },
   "NIC": {
-   "pct": -2.34,
-   "close": 0.542,
+   "pct": -1.44,
+   "close": 0.547,
    "halted": false
   },
   "NST": {
-   "pct": 3.02,
-   "close": 24.2,
+   "pct": 3.28,
+   "close": 24.26,
    "halted": false
   },
   "NWH": {
-   "pct": -1.11,
-   "close": 7.15,
+   "pct": -1.24,
+   "close": 7.14,
    "halted": false
   },
   "NWL": {
-   "pct": -1.73,
-   "close": 16.46,
+   "pct": -2.33,
+   "close": 16.36,
    "halted": false
   },
   "NWS": {
-   "pct": 0.26,
-   "close": 45.52,
+   "pct": 0.18,
+   "close": 45.48,
    "halted": false
   },
   "NXT": {
-   "pct": 0.81,
-   "close": 12.52,
+   "pct": 0.16,
+   "close": 12.44,
    "halted": false
   },
   "ORG": {
-   "pct": 0.04,
-   "close": 12.365,
+   "pct": 0.4,
+   "close": 12.41,
    "halted": false
   },
   "ORI": {
-   "pct": -0.47,
-   "close": 22.065,
+   "pct": -0.23,
+   "close": 22.12,
    "halted": false
   },
   "PDN": {
-   "pct": 2.07,
-   "close": 7.39,
+   "pct": 2.56,
+   "close": 7.425,
    "halted": false
   },
   "PLS": {
-   "pct": -1.83,
-   "close": 2.415,
+   "pct": -0.61,
+   "close": 2.445,
    "halted": false
   },
   "PME": {
-   "pct": 1.94,
-   "close": 219.92,
+   "pct": 2.35,
+   "close": 220.79,
    "halted": false
   },
   "PMV": {
@@ -1916,68 +1944,68 @@
    "halted": false
   },
   "PNI": {
-   "pct": 1.49,
-   "close": 14.3,
+   "pct": 1.21,
+   "close": 14.26,
    "halted": false
   },
   "PPT": {
-   "pct": -1.48,
-   "close": 17.31,
+   "pct": -1.65,
+   "close": 17.28,
    "halted": false
   },
   "QAN": {
-   "pct": 0.71,
-   "close": 9.94,
+   "pct": 0.3,
+   "close": 9.9,
    "halted": false
   },
   "QBE": {
-   "pct": -0.25,
-   "close": 27.62,
+   "pct": -0.38,
+   "close": 27.585,
    "halted": false
   },
   "REA": {
-   "pct": 1.31,
-   "close": 160.795,
+   "pct": 1.06,
+   "close": 160.4,
    "halted": false
   },
   "REH": {
-   "pct": 0.33,
-   "close": 18.16,
+   "pct": 1.16,
+   "close": 18.31,
    "halted": false
   },
   "RHC": {
-   "pct": 2.42,
-   "close": 55.77,
+   "pct": 2.45,
+   "close": 55.785,
    "halted": false
   },
   "RIO": {
-   "pct": -1.18,
-   "close": 145.94,
+   "pct": -1.07,
+   "close": 146.105,
    "halted": false
   },
   "RMD": {
-   "pct": 1.47,
-   "close": 37.25,
+   "pct": 1.53,
+   "close": 37.27,
    "halted": false
   },
   "RMS": {
-   "pct": 1.2,
-   "close": 3.805,
+   "pct": 1.73,
+   "close": 3.825,
    "halted": false
   },
   "RRL": {
-   "pct": 2.1,
-   "close": 6.81,
+   "pct": 1.57,
+   "close": 6.775,
    "halted": false
   },
   "S32": {
-   "pct": -0.23,
-   "close": 4.41,
+   "pct": 0.68,
+   "close": 4.45,
    "halted": false
   },
   "SCG": {
-   "pct": 1.24,
-   "close": 3.675,
+   "pct": 1.1,
+   "close": 3.67,
    "halted": false
   },
   "SDR": {
@@ -1986,48 +2014,48 @@
    "halted": false
   },
   "SEK": {
-   "pct": 3.2,
-   "close": 13.86,
+   "pct": 3.69,
+   "close": 13.925,
    "halted": false
   },
   "SFR": {
-   "pct": -0.67,
-   "close": 17.66,
+   "pct": 0.39,
+   "close": 17.85,
    "halted": false
   },
   "SGH": {
-   "pct": -2.76,
-   "close": 40.48,
+   "pct": -1.93,
+   "close": 40.825,
    "halted": false
   },
   "SGM": {
-   "pct": 1.23,
-   "close": 19.72,
+   "pct": 1.49,
+   "close": 19.77,
    "halted": false
   },
   "SGP": {
-   "pct": 1.62,
-   "close": 4.38,
+   "pct": 2.2,
+   "close": 4.405,
    "halted": false
   },
   "SGR": {
-   "pct": 0.0,
-   "close": 0.185,
+   "pct": -2.7,
+   "close": 0.18,
    "halted": false
   },
   "SHL": {
-   "pct": 0.44,
-   "close": 22.79,
+   "pct": 0.35,
+   "close": 22.77,
    "halted": false
   },
   "SIG": {
-   "pct": 1.34,
-   "close": 2.645,
+   "pct": 1.72,
+   "close": 2.655,
    "halted": false
   },
   "STO": {
-   "pct": -1.15,
-   "close": 8.995,
+   "pct": -1.7,
+   "close": 8.945,
    "halted": false
   },
   "SUL": {
@@ -2036,8 +2064,8 @@
    "halted": false
   },
   "SUN": {
-   "pct": -0.34,
-   "close": 20.63,
+   "pct": -0.19,
+   "close": 20.66,
    "halted": false
   },
   "TAH": {
@@ -2046,8 +2074,8 @@
    "halted": false
   },
   "TCL": {
-   "pct": 0.23,
-   "close": 15.105,
+   "pct": -0.83,
+   "close": 14.945,
    "halted": false
   },
   "TLS": {
@@ -2056,23 +2084,23 @@
    "halted": false
   },
   "TLX": {
-   "pct": 0.04,
-   "close": 12.795,
+   "pct": 0.23,
+   "close": 12.82,
    "halted": false
   },
   "TNE": {
-   "pct": 0.78,
-   "close": 30.395,
+   "pct": 1.06,
+   "close": 30.48,
    "halted": false
   },
   "TPG": {
-   "pct": 0.23,
-   "close": 4.29,
+   "pct": 0.7,
+   "close": 4.31,
    "halted": false
   },
   "TPW": {
-   "pct": 2.77,
-   "close": 6.31,
+   "pct": 2.2,
+   "close": 6.275,
    "halted": false
   },
   "TTM": {
@@ -2081,8 +2109,8 @@
    "halted": false
   },
   "TWE": {
-   "pct": 3.27,
-   "close": 6.475,
+   "pct": 2.79,
+   "close": 6.445,
    "halted": false
   },
   "VCX": {
@@ -2091,81 +2119,81 @@
    "halted": false
   },
   "VEA": {
-   "pct": 0.4,
-   "close": 2.5,
+   "pct": 0.6,
+   "close": 2.505,
    "halted": false
   },
   "WAF": {
-   "pct": 1.24,
-   "close": 4.09,
+   "pct": 2.23,
+   "close": 4.13,
    "halted": false
   },
   "WBC": {
-   "pct": -2.1,
-   "close": 34.755,
+   "pct": -2.51,
+   "close": 34.61,
    "halted": false
   },
   "WDS": {
-   "pct": -0.78,
-   "close": 31.73,
+   "pct": -1.16,
+   "close": 31.61,
    "halted": false
   },
   "WEB": {
-   "pct": 3.6,
-   "close": 2.88,
+   "pct": 5.04,
+   "close": 2.92,
    "halted": false
   },
   "WES": {
-   "pct": 1.37,
-   "close": 74.88,
+   "pct": 1.46,
+   "close": 74.95,
    "halted": false
   },
   "WGX": {
-   "pct": 0.17,
-   "close": 5.95,
+   "pct": 0.84,
+   "close": 5.99,
    "halted": false
   },
   "WHC": {
-   "pct": -0.56,
-   "close": 7.985,
+   "pct": -0.44,
+   "close": 7.995,
    "halted": false
   },
   "WOW": {
-   "pct": 1.05,
-   "close": 37.71,
+   "pct": 1.47,
+   "close": 37.87,
    "halted": false
   },
   "WTC": {
-   "pct": 1.27,
-   "close": 54.91,
+   "pct": 0.9,
+   "close": 54.71,
    "halted": false
   },
   "XRO": {
-   "pct": 1.57,
-   "close": 80.62,
+   "pct": 1.08,
+   "close": 80.23,
    "halted": false
   },
   "YAL": {
-   "pct": -0.08,
-   "close": 6.125,
+   "pct": 0.08,
+   "close": 6.135,
    "halted": false
   }
  },
  "top_movers": [
   "APA",
-  "LYC",
-  "BOE",
-  "A2M",
-  "MSB",
-  "MCY",
-  "WEB",
   "IMU",
-  "NEU",
+  "A2M",
+  "WEB",
   "GQG",
-  "TWE",
-  "SEK",
+  "MSB",
+  "BOE",
   "GMG",
+  "NEU",
+  "SEK",
+  "NST",
+  "MCY",
+  "LNW",
   "DTL",
-  "LNW"
+  "TWE"
  ]
 }
