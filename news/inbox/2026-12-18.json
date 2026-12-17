@@ -1,7 +1,7 @@
 {
  "schema": "afr-inbox-v1",
  "date": "2026-12-18",
- "collected_at": "2026-12-17T13:37:08+00:00",
+ "collected_at": "2026-12-17T14:37:54+00:00",
  "headlines": [
   {
    "title": "Elite schools hit $55k a year, but mid-fee parents cop steepest hikes",
@@ -257,27 +257,6 @@
    }
   },
   {
-   "title": "Private credit jitters? Tell that to Zagga’s family office backers",
-   "url": "https://www.afr.com/street-talk/private-credit-jitters-tell-that-to-zagga-s-family-office-backers-20261217-p61mww",
-   "section": "street-talk",
-   "date": "2026-12-17",
-   "published": "2026-12-17T05:27:32+00:00",
-   "codes": [],
-   "hints": {
-    "amounts": [
-     "$1.4 billion"
-    ],
-    "names": [
-     "Zagga",
-     "Australian",
-     "Skylife Capital",
-     "Tartak",
-     "Earlier",
-     "Australian Competition and Consumer Commission"
-    ]
-   }
-  },
-  {
    "title": "Aussie dollar caught in ‘perfect storm’ with the worst yet to come",
    "url": "https://www.afr.com/markets/currencies/aussie-dollar-caught-in-perfect-storm-with-the-worst-yet-to-come-20261217-p61n2m",
    "section": "markets",
@@ -291,6 +270,29 @@
      "Australian",
      "Reserve Bank",
      "Even"
+    ]
+   }
+  },
+  {
+   "title": "Top fundies waive fees in the name of sport",
+   "url": "https://www.afr.com/companies/sport/top-fundies-waive-fees-in-the-name-of-sport-20261217-p61mqa",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": [
+    "RPL"
+   ],
+   "hints": {
+    "amounts": [
+     "$300,000",
+     "$30 million",
+     "$500 million"
+    ],
+    "names": [
+     "Olympic",
+     "Geoff Wilson",
+     "Australian Olympic Committee",
+     "Wilson Asset Management",
+     "Regal Partners and Fidelity"
     ]
    }
   },
@@ -313,6 +315,39 @@
      "Jensen Huang",
      "Huang",
      "Chinese"
+    ]
+   }
+  },
+  {
+   "title": "Courts rush to protect powerful barristers in escort sex scandal",
+   "url": "https://www.afr.com/companies/professional-services/courts-rush-to-protect-powerful-barristers-in-escort-sex-scandal-20261217-p61n6v",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "of Sydney"
+    ]
+   }
+  },
+  {
+   "title": "Private credit jitters? Tell that to Zagga’s family office backers",
+   "url": "https://www.afr.com/street-talk/private-credit-jitters-tell-that-to-zagga-s-family-office-backers-20261217-p61mww",
+   "section": "street-talk",
+   "date": "2026-12-17",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$1.4 billion"
+    ],
+    "names": [
+     "Zagga",
+     "Australian",
+     "Skylife Capital",
+     "Tartak",
+     "Earlier",
+     "Australian Competition and Consumer Commission"
     ]
    }
   },
@@ -658,23 +693,6 @@
    }
   },
   {
-   "title": "Jobless rate dips to 4.8pc as lay-offs hit post-COVID peak",
-   "url": "https://www.afr.com/policy/economy/jobless-rate-dips-to-4-8pc-as-part-time-employment-surges-20261217-p61n62",
-   "section": "policy",
-   "date": "2026-12-17",
-   "codes": [],
-   "hints": {
-    "amounts": [
-     "4.9 per cent",
-     "4.8 per cent"
-    ],
-    "names": [
-     "Data",
-     "Australian Bureau of Statistics"
-    ]
-   }
-  },
-  {
    "title": "Trump’s energy tsar locks horns with PM over renewables",
    "url": "https://www.afr.com/policy/energy-and-climate/trump-s-energy-tsar-locks-horns-with-pm-over-renewables-20261216-p61mz9",
    "section": "policy",
@@ -966,29 +984,6 @@
    "codes": []
   },
   {
-   "title": "Top fundies waive fees in the name of sport",
-   "url": "https://www.afr.com/companies/sport/top-fundies-waive-fees-in-the-name-of-sport-20261217-p61mqa",
-   "section": "companies",
-   "date": "2026-12-17",
-   "codes": [
-    "RPL"
-   ],
-   "hints": {
-    "amounts": [
-     "$300,000",
-     "$30 million",
-     "$500 million"
-    ],
-    "names": [
-     "Olympic",
-     "Geoff Wilson",
-     "Australian Olympic Committee",
-     "Wilson Asset Management",
-     "Regal Partners and Fidelity"
-    ]
-   }
-  },
-  {
    "title": "The valuation gap in global shares",
    "url": "https://www.afr.com/companies/financial-services/the-valuation-gap-in-global-shares-20261217-p61m8w",
    "section": "companies",
@@ -1022,19 +1017,6 @@
      "Fleet",
      "Westkon",
      "TR Group"
-    ]
-   }
-  },
-  {
-   "title": "Courts rush to protect powerful barristers in escort sex scandal",
-   "url": "https://www.afr.com/companies/professional-services/courts-rush-to-protect-powerful-barristers-in-escort-sex-scandal-20261217-p61n6v",
-   "section": "companies",
-   "date": "2026-12-17",
-   "codes": [],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "of Sydney"
     ]
    }
   },
@@ -1283,6 +1265,23 @@
    "section": "markets",
    "date": "2026-12-15",
    "codes": []
+  },
+  {
+   "title": "Jobless rate dips to 4.8pc as lay-offs hit post-COVID peak",
+   "url": "https://www.afr.com/policy/economy/jobless-rate-dips-to-4-8pc-as-part-time-employment-surges-20261217-p61n62",
+   "section": "policy",
+   "date": "2026-12-17",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "4.9 per cent",
+     "4.8 per cent"
+    ],
+    "names": [
+     "Data",
+     "Australian Bureau of Statistics"
+    ]
+   }
   },
   {
    "title": "Western Australia’s sweetheart GST deal costs each taxpayer $1800",
