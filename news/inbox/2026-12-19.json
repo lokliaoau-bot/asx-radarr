@@ -1,7 +1,7 @@
 {
  "schema": "afr-inbox-v1",
  "date": "2026-12-19",
- "collected_at": "2026-12-18T13:09:57+00:00",
+ "collected_at": "2026-12-18T14:25:41+00:00",
  "headlines": [
   {
    "title": "CBA to double cyber spending as Comyn warns of ‘relentless’ attacks",
@@ -166,26 +166,6 @@
    }
   },
   {
-   "title": "A spare tyre used to be standard with your car. Not any more",
-   "url": "https://www.afr.com/companies/transport/a-spare-tyre-used-to-be-standard-with-your-car-not-any-more-20261218-p61lur",
-   "section": "companies",
-   "date": "2026-12-18",
-   "published": "2026-12-18T05:00:00+00:00",
-   "codes": [
-    "COL"
-   ],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Stephen Coles",
-     "Gold Coast",
-     "Pacific Motorway",
-     "Normally",
-     "Cupra Born"
-    ]
-   }
-  },
-  {
    "title": "The housing crash is coming for bank shareholders",
    "url": "https://www.afr.com/markets/equity-markets/the-housing-crash-is-coming-for-bank-shareholders-20261218-p61nkw",
    "section": "markets",
@@ -211,6 +191,25 @@
      "Goldman Sachs",
      "Australian",
      "Economists"
+    ]
+   }
+  },
+  {
+   "title": "A spare tyre used to be standard with your car. Not any more",
+   "url": "https://www.afr.com/companies/transport/a-spare-tyre-used-to-be-standard-with-your-car-not-any-more-20261218-p61lur",
+   "section": "companies",
+   "date": "2026-12-18",
+   "codes": [
+    "COL"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Stephen Coles",
+     "Gold Coast",
+     "Pacific Motorway",
+     "Normally",
+     "Cupra Born"
     ]
    }
   },
@@ -334,6 +333,42 @@
    "title": "Double Bay’s real estate elite feel the downturn",
    "url": "https://www.afr.com/rear-window/double-bay-s-real-estate-elite-feel-the-downturn-20261217-p61muj",
    "section": "rear-window",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "What wins over 30 years – borrowing for family home upgrade or shares?",
+   "url": "https://www.afr.com/wealth/personal-finance/what-wins-over-30-years-family-home-upgrade-or-geared-shares-20261216-p61byo",
+   "section": "wealth",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Should we keep our SMSF or wind it up and move to an industry fund?",
+   "url": "https://www.afr.com/wealth/personal-finance/should-we-keep-our-smsf-or-wind-it-up-and-move-to-an-industry-fund-20261218-p61lg9",
+   "section": "wealth",
+   "date": "2026-12-18",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$2.2 million",
+     "$2750",
+     "$12,000",
+     "$28,000",
+     "$42,000"
+    ],
+    "names": [
+     "High",
+     "Wrap",
+     "Our",
+     "SMSF"
+    ]
+   }
+  },
+  {
+   "title": "Commercial property is expected to boom – and where buyers get burnt",
+   "url": "https://www.afr.com/wealth/personal-finance/why-this-residential-property-investor-just-bought-a-2m-warehouse-20261217-p61dsu",
+   "section": "wealth",
    "date": "2026-12-17",
    "codes": []
   },
@@ -500,35 +535,6 @@
    "title": "St Kilda Road office block sells for half the price it was bought for",
    "url": "https://www.afr.com/property/commercial/st-kilda-road-office-block-sells-for-half-the-price-it-was-bought-for-20261216-p61mq2",
    "section": "property",
-   "date": "2026-12-16",
-   "codes": []
-  },
-  {
-   "title": "Should we keep our SMSF or wind it up and move to an industry fund?",
-   "url": "https://www.afr.com/wealth/personal-finance/should-we-keep-our-smsf-or-wind-it-up-and-move-to-an-industry-fund-20261218-p61lg9",
-   "section": "wealth",
-   "date": "2026-12-18",
-   "codes": [],
-   "hints": {
-    "amounts": [
-     "$2.2 million",
-     "$2750",
-     "$12,000",
-     "$28,000",
-     "$42,000"
-    ],
-    "names": [
-     "High",
-     "Wrap",
-     "Our",
-     "SMSF"
-    ]
-   }
-  },
-  {
-   "title": "What wins over 30 years – borrowing for family home upgrade or shares?",
-   "url": "https://www.afr.com/wealth/personal-finance/what-wins-over-30-years-family-home-upgrade-or-geared-shares-20261216-p61byo",
-   "section": "wealth",
    "date": "2026-12-16",
    "codes": []
   },
