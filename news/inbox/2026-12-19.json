@@ -1,0 +1,1093 @@
+{
+ "schema": "afr-inbox-v1",
+ "date": "2026-12-19",
+ "collected_at": "2026-12-18T13:09:57+00:00",
+ "headlines": [
+  {
+   "title": "CBA to double cyber spending as Comyn warns of ‘relentless’ attacks",
+   "url": "https://www.afr.com/companies/financial-services/cba-to-double-cyber-spending-as-comyn-warns-of-relentless-attacks-20261218-p61msl",
+   "section": "companies",
+   "date": "2026-12-18",
+   "published": "2026-12-18T06:52:40+00:00",
+   "codes": [
+    "CBA"
+   ],
+   "hints": {
+    "amounts": [
+     "$2 billion"
+    ],
+    "names": [
+     "Commonwealth Bank",
+     "Matt Comyn",
+     "Home Affairs Minister Tony Burke"
+    ]
+   }
+  },
+  {
+   "title": "Matt Comyn on hacking crisis, Chook awards and stock tips for 2027",
+   "url": "https://www.afr.com/policy/economy/matt-comyn-on-hacking-crisis-chook-awards-and-stock-tips-for-2027-20261218-p61m1g",
+   "section": "policy",
+   "date": "2026-12-18",
+   "published": "2026-12-18T06:32:45+00:00",
+   "codes": [
+    "CBA"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Business",
+     "Anthony Macdonald and Chanticleer",
+     "James Thomson",
+     "Chanticleer",
+     "Anthony Macdonald",
+     "Commonwealth Bank",
+     "Matt Comyn",
+     "Chook"
+    ]
+   }
+  },
+  {
+   "title": "A Current Affair, August 1998.",
+   "url": "https://www.afr.com/companies/manufacturing/a-current-affair-august-1998-20261218-p61lv3",
+   "section": "companies",
+   "date": "2026-12-18",
+   "published": "2026-12-18T06:30:00+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": []
+   }
+  },
+  {
+   "title": "Big swings and small rewards cap a frightening year on the ASX",
+   "url": "https://www.afr.com/markets/equity-markets/big-swings-and-small-rewards-cap-a-memorable-year-on-the-asx-20261218-p61mhh",
+   "section": "markets",
+   "date": "2026-12-18",
+   "published": "2026-12-18T06:13:07+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "0.85 per cent",
+     "$300 billion"
+    ],
+    "names": [
+     "Middle East",
+     "Reserve Bank",
+     "Australian",
+     "Christmas",
+     "S&P",
+     "Index"
+    ]
+   }
+  },
+  {
+   "title": "Banks face $20b capital hit under cyberattack stress test scenario",
+   "url": "https://www.afr.com/companies/financial-services/banks-face-20b-capital-hit-under-cyberattack-stress-test-scenario-20261218-p61nhj",
+   "section": "companies",
+   "date": "2026-12-18",
+   "published": "2026-12-18T05:45:32+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$20 billion"
+    ],
+    "names": [
+     "Australia",
+     "Costs",
+     "Australian Prudential Regulation Authority"
+    ]
+   }
+  },
+  {
+   "title": "ASX closes higher; AMP Bank warns borrowers after third-party hack",
+   "url": "https://www.afr.com/markets/equity-markets/tech-powers-wall-street-higher-nvidia-surges-more-than-8pc-20261218-p61nfg",
+   "section": "markets",
+   "date": "2026-12-18",
+   "published": "2026-12-18T05:25:19+00:00",
+   "codes": [
+    "AMP"
+   ],
+   "hints": {
+    "amounts": [
+     "1.1 per cent",
+     "0.7 per cent",
+     "0.8 per cent",
+     "4.1 per cent"
+    ],
+    "names": [
+     "Baillie Gifford",
+     "Anthropic",
+     "Nvidia Share",
+     "Australian",
+     "Wall Street",
+     "S&P",
+     "Index",
+     "AFR Real Economy Index"
+    ]
+   }
+  },
+  {
+   "title": "Victoria facing winter gas squeeze as reserves hit record low",
+   "url": "https://www.afr.com/policy/energy-and-climate/victoria-facing-winter-gas-squeeze-as-reserves-hit-record-low-20261218-p61nho",
+   "section": "policy",
+   "date": "2026-12-18",
+   "published": "2026-12-18T05:08:29+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "36 per cent"
+    ],
+    "names": [
+     "Victoria",
+     "Bass Strait",
+     "Lochard Energy",
+     "Iona"
+    ]
+   }
+  },
+  {
+   "title": "Charities scale back programs as cost of living hits the donor dollar",
+   "url": "https://www.afr.com/policy/economy/government-on-track-to-miss-philanthropy-target-20261218-p61n82",
+   "section": "policy",
+   "date": "2026-12-18",
+   "published": "2026-12-18T05:00:31+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$500",
+     "33 per cent"
+    ],
+    "names": [
+     "Philanthropy Australia",
+     "Australians",
+     "Australian Generosity Tracker",
+     "Strategic and Ignte"
+    ]
+   }
+  },
+  {
+   "title": "A spare tyre used to be standard with your car. Not any more",
+   "url": "https://www.afr.com/companies/transport/a-spare-tyre-used-to-be-standard-with-your-car-not-any-more-20261218-p61lur",
+   "section": "companies",
+   "date": "2026-12-18",
+   "published": "2026-12-18T05:00:00+00:00",
+   "codes": [
+    "COL"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Stephen Coles",
+     "Gold Coast",
+     "Pacific Motorway",
+     "Normally",
+     "Cupra Born"
+    ]
+   }
+  },
+  {
+   "title": "The housing crash is coming for bank shareholders",
+   "url": "https://www.afr.com/markets/equity-markets/the-housing-crash-is-coming-for-bank-shareholders-20261218-p61nkw",
+   "section": "markets",
+   "date": "2026-12-18",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Australia",
+     "Bank"
+    ]
+   }
+  },
+  {
+   "title": "Goldman Sachs puts chances of a 2027 recession at one in three",
+   "url": "https://www.afr.com/policy/economy/one-in-three-chance-of-recession-in-2027-20261218-p61nh5",
+   "section": "policy",
+   "date": "2026-12-18",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Goldman Sachs",
+     "Australian",
+     "Economists"
+    ]
+   }
+  },
+  {
+   "title": "Land Rover sues BYD to block rollout of Defender rival in Australia",
+   "url": "https://www.afr.com/companies/transport/land-rover-sues-byd-to-block-rollout-of-defender-rival-in-australia-20261218-p61nb7",
+   "section": "companies",
+   "date": "2026-12-18",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "British",
+     "Jaguar Land Rover",
+     "Federal Court",
+     "China",
+     "BYD",
+     "SUV",
+     "Australia",
+     "Defender"
+    ]
+   }
+  },
+  {
+   "title": "Inside Australia’s $7b cocaine boom and the cartels cashing in",
+   "url": "https://www.afr.com/companies/retail/wines-and-lines-why-cocaine-cartels-target-australia-20261218-p61iwr",
+   "section": "companies",
+   "date": "2026-12-18",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Business",
+     "Billy",
+     "Demand",
+     "New",
+     "Australians",
+     "Australian Financial ReviewThe Daily",
+     "Habit of Successful People"
+    ]
+   }
+  },
+  {
+   "title": "John Wylie’s Tanarra Credit Partners sold to Hong Kong-based manager",
+   "url": "https://www.afr.com/street-talk/john-wylie-s-tanarra-credit-partners-sold-to-hong-kong-based-manager-20261217-p61n9p",
+   "section": "street-talk",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Private credit jitters? Tell that to Zagga’s family office backers",
+   "url": "https://www.afr.com/street-talk/private-credit-jitters-tell-that-to-zagga-s-family-office-backers-20261217-p61mww",
+   "section": "street-talk",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "DGR Global founder hits shareholders with his case as Raper creeps up",
+   "url": "https://www.afr.com/street-talk/dgr-global-founder-hits-shareholders-with-his-case-as-raper-creeps-up-20261217-p61n9o",
+   "section": "street-talk",
+   "date": "2026-12-17",
+   "codes": [
+    "DGR"
+   ]
+  },
+  {
+   "title": "Corporate Australia’s biggest winners and losers of the year",
+   "url": "https://www.afr.com/chanticleer/the-good-bad-and-ugly-of-corporate-australia-in-2026-20261218-p61na7",
+   "section": "chanticleer",
+   "date": "2026-12-18",
+   "codes": [
+    "CTD",
+    "WOW"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Corporate Australia",
+     "During",
+     "Artificial",
+     "Woolworths",
+     "Australian"
+    ]
+   }
+  },
+  {
+   "title": "Westpac just put banks on brink of bear market. It may get worse today",
+   "url": "https://www.afr.com/chanticleer/136b-hole-in-the-banks-is-a-recession-warning-it-ll-get-louder-today-20261217-p61n20",
+   "section": "chanticleer",
+   "date": "2026-12-17",
+   "codes": [
+    "WBC"
+   ]
+  },
+  {
+   "title": "The ASX can’t afford more companies decamping to the US",
+   "url": "https://www.afr.com/chanticleer/the-asx-can-t-afford-more-companies-decamping-to-the-us-20261216-p61mvz",
+   "section": "chanticleer",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "At CBA, all strategic roads lead to McKinsey",
+   "url": "https://www.afr.com/rear-window/at-cba-all-strategic-roads-lead-to-mckinsey-20261217-p61n81",
+   "section": "rear-window",
+   "date": "2026-12-17",
+   "codes": [
+    "CBA"
+   ]
+  },
+  {
+   "title": "Tourism lobby headed for crash landing",
+   "url": "https://www.afr.com/rear-window/tourism-lobby-headed-for-crash-landing-20261217-p61n3x",
+   "section": "rear-window",
+   "date": "2026-12-17",
+   "codes": [
+    "THL"
+   ]
+  },
+  {
+   "title": "Double Bay’s real estate elite feel the downturn",
+   "url": "https://www.afr.com/rear-window/double-bay-s-real-estate-elite-feel-the-downturn-20261217-p61muj",
+   "section": "rear-window",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Metrics partly re-opens frozen wholesale fund redemptions after months",
+   "url": "https://www.afr.com/companies/financial-services/metrics-to-update-investors-on-fund-redemptions-20261218-p61ngx",
+   "section": "companies",
+   "date": "2026-12-18",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$40 billion"
+    ],
+    "names": [
+     "Metrics Credit Partners"
+    ]
+   }
+  },
+  {
+   "title": "VietJet clears path for Australian take-off with American financier",
+   "url": "https://www.afr.com/companies/transport/vietjet-clears-path-for-australian-take-off-with-american-financier-20261218-p61n7x",
+   "section": "companies",
+   "date": "2026-12-18",
+   "codes": [
+    "VGN"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "VietJet Air",
+     "Castlelake",
+     "Asian",
+     "Qantas and Virgin Australia"
+    ]
+   }
+  },
+  {
+   "title": "Cochlear’s longtime CEO to step down after tumultuous year",
+   "url": "https://www.afr.com/companies/healthcare-and-fitness/dig-howitt-to-step-down-as-cochlear-ceo-after-nine-years-20261218-p61ngy",
+   "section": "companies",
+   "date": "2026-12-18",
+   "codes": [
+    "COH"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Dig Howitt",
+     "Cochlear",
+     "Howitt",
+     "European and Middle East",
+     "Anthony Bishop"
+    ]
+   }
+  },
+  {
+   "title": "Top fundies waive fees in the name of sport",
+   "url": "https://www.afr.com/companies/sport/top-fundies-waive-fees-in-the-name-of-sport-20261217-p61mqa",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Burke warns of stretched supply lines amid Woolworths hack crisis",
+   "url": "https://www.afr.com/companies/retail/woolworths-ceo-can-t-guarantee-hackers-expelled-from-its-systems-20261217-p61n5t",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": [
+    "WOW"
+   ]
+  },
+  {
+   "title": "The hidden 23pc tax in your Uber Eats order",
+   "url": "https://www.afr.com/policy/economy/the-hidden-23pc-tax-in-your-uber-eats-order-20261217-p61n6o",
+   "section": "policy",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Aussie dollar caught in ‘perfect storm’ with the worst yet to come",
+   "url": "https://www.afr.com/markets/currencies/aussie-dollar-caught-in-perfect-storm-with-the-worst-yet-to-come-20261217-p61n2m",
+   "section": "markets",
+   "date": "2026-12-17",
+   "codes": [
+    "ABB"
+   ]
+  },
+  {
+   "title": "Aussie funds bet big on Nvidia’s resurgence after $5trn rout",
+   "url": "https://www.afr.com/markets/equity-markets/aussie-funds-bet-big-on-nvidia-s-resurgence-after-5trn-rout-20261217-p61n63",
+   "section": "markets",
+   "date": "2026-12-17",
+   "codes": [
+    "ABB"
+   ]
+  },
+  {
+   "title": "Here’s how this fundie is trading the volatility in global politics",
+   "url": "https://www.afr.com/markets/equity-markets/here-s-how-this-fundie-is-trading-the-volatility-in-global-politics-20261217-p61mhw",
+   "section": "markets",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "ASX short sellers make $2.4b from the AI tech rout",
+   "url": "https://www.afr.com/markets/equity-markets/asx-short-sellers-make-2-4b-from-the-ai-tech-rout-20261216-p61me1",
+   "section": "markets",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Uranium stocks surge after being caught up in ‘AI hallucination’",
+   "url": "https://www.afr.com/markets/commodities/uranium-stocks-surge-after-being-caught-up-in-ai-hallucination-20261216-p61mu2",
+   "section": "markets",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Australia’s biggest super fund has a loyalty problem",
+   "url": "https://www.afr.com/wealth/superannuation/australia-s-biggest-super-fund-has-a-loyalty-problem-20261217-p61ms9",
+   "section": "wealth",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Top 10 mansion sales take $260m hit in year of the downturn",
+   "url": "https://www.afr.com/property/residential/top-10-mansion-sales-take-260m-hit-in-year-of-the-downturn-20261218-p61dak",
+   "section": "property",
+   "date": "2026-12-18",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$250 million",
+     "$479 million",
+     "$260 million"
+    ],
+    "names": [
+     "Australia"
+    ]
+   }
+  },
+  {
+   "title": "Buyers steer clear of new houses as downturn makes old homes cheaper",
+   "url": "https://www.afr.com/property/residential/buyers-steer-clear-of-new-houses-as-downturn-makes-old-homes-cheaper-20261217-p61hmd",
+   "section": "property",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Catalano seeks $10m in damages over $30m luxury Gurner apartment",
+   "url": "https://www.afr.com/property/residential/catalano-seeks-10m-in-damages-over-30m-luxury-gurner-apartment-20261216-p61mn2",
+   "section": "property",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Former Macquarie Capital chairman pays $38m to join new tower of power",
+   "url": "https://www.afr.com/property/residential/former-macquarie-capital-chair-pays-38m-to-join-new-tower-of-power-20261216-p61mmi",
+   "section": "property",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "St Kilda Road office block sells for half the price it was bought for",
+   "url": "https://www.afr.com/property/commercial/st-kilda-road-office-block-sells-for-half-the-price-it-was-bought-for-20261216-p61mq2",
+   "section": "property",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Should we keep our SMSF or wind it up and move to an industry fund?",
+   "url": "https://www.afr.com/wealth/personal-finance/should-we-keep-our-smsf-or-wind-it-up-and-move-to-an-industry-fund-20261218-p61lg9",
+   "section": "wealth",
+   "date": "2026-12-18",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$2.2 million",
+     "$2750",
+     "$12,000",
+     "$28,000",
+     "$42,000"
+    ],
+    "names": [
+     "High",
+     "Wrap",
+     "Our",
+     "SMSF"
+    ]
+   }
+  },
+  {
+   "title": "What wins over 30 years – borrowing for family home upgrade or shares?",
+   "url": "https://www.afr.com/wealth/personal-finance/what-wins-over-30-years-family-home-upgrade-or-geared-shares-20261216-p61byo",
+   "section": "wealth",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Cyberattacks top market risks in 2027: Deutsche Bank survey",
+   "url": "https://www.afr.com/markets/equity-markets/cyberattacks-top-market-risks-in-2027-deutsche-bank-survey-20261217-p61n4a",
+   "section": "markets",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "When will AI start improving itself? Probably in 2027",
+   "url": "https://www.afr.com/technology/when-will-ai-start-improving-itself-probably-in-2027-20261217-p61mw3",
+   "section": "technology",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Christian Brothers schools face campus cutbacks to pay abuse claims",
+   "url": "https://www.afr.com/policy/health-and-education/christian-brothers-schools-face-campus-cutbacks-to-pay-abuse-claims-20261217-p61n9x",
+   "section": "policy",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Wright heir makes rare court appearance in decade-long family feud",
+   "url": "https://www.afr.com/wealth/people/wright-heir-makes-rare-court-appearance-in-decade-long-family-feud-20261216-p61n0w",
+   "section": "wealth",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Upskilling unicorn Go1 reveals heavy loss in Australia",
+   "url": "https://www.afr.com/technology/upskilling-unicorn-go1-reveals-heavy-loss-in-australia-20261216-p61mij",
+   "section": "technology",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Private equity on the menu for restaurant QR ordering start-up",
+   "url": "https://www.afr.com/street-talk/pe-on-the-menu-for-restaurant-qr-ordering-start-up-chewzie-20261217-p61n6m",
+   "section": "street-talk",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Lew-sized headache barrels for David Jones amid concession acrimony",
+   "url": "https://www.afr.com/street-talk/lew-sized-headache-barrels-for-david-jones-amid-concession-acrimony-20261217-p61n88",
+   "section": "street-talk",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Pengana’s Rhett Kessler hangs up his boots after Blackwattle deal",
+   "url": "https://www.afr.com/street-talk/pengana-s-rhett-kessler-hangs-up-his-boots-after-blackwattle-deal-20261216-p61n2f",
+   "section": "street-talk",
+   "date": "2026-12-16",
+   "codes": [
+    "PCG"
+   ]
+  },
+  {
+   "title": "Former Eucalyptus exec raises seed funding for legal AI start-up",
+   "url": "https://www.afr.com/street-talk/former-eucalyptus-exec-raises-seed-funding-for-legal-ai-start-up-20261216-p61n0d",
+   "section": "street-talk",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Goldman bankers start buyer hunt for Ardonagh’s $300m-a-year Envest",
+   "url": "https://www.afr.com/street-talk/goldman-bankers-starts-buyer-hunt-for-ardonagh-s-300m-a-year-envest-20261216-p61m5z",
+   "section": "street-talk",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Glencore’s go-to lawyer trades Mallesons for rival",
+   "url": "https://www.afr.com/street-talk/glencore-s-go-to-lawyer-trades-mallesons-for-rival-20261216-p61mx1",
+   "section": "street-talk",
+   "date": "2026-12-16",
+   "codes": [
+    "GLC"
+   ]
+  },
+  {
+   "title": "Dairy giant Fonterra brings in Barrenjoey to review generation assets",
+   "url": "https://www.afr.com/street-talk/dairy-giant-fonterra-brings-in-barrenjoey-to-review-generation-assets-20261216-p61mum",
+   "section": "street-talk",
+   "date": "2026-12-16",
+   "codes": [
+    "BJY"
+   ]
+  },
+  {
+   "title": "We’ve got the Woolies hack upside down. This is the real crisis",
+   "url": "https://www.afr.com/chanticleer/we-ve-got-the-woolies-hack-upside-down-this-is-the-real-crisis-20261216-p61mzn",
+   "section": "chanticleer",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "BlackRock’s Larry Fink has a plan to save AI from itself",
+   "url": "https://www.afr.com/chanticleer/blackrock-s-larry-fink-has-a-plan-to-save-ai-from-itself-20261216-p61moj",
+   "section": "chanticleer",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Matt Comyn has got full McKinsey brain",
+   "url": "https://www.afr.com/rear-window/matt-comyn-has-got-full-mckinsey-brain-20261216-p61l6t",
+   "section": "rear-window",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Minderoo boss John Hartman’s awkward family punt",
+   "url": "https://www.afr.com/rear-window/minderoo-boss-john-hartman-s-awkward-family-punt-20261216-p61mj9",
+   "section": "rear-window",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Federal Court blasts AusSuper over ‘corporate governance by inertia’",
+   "url": "https://www.afr.com/companies/financial-services/judge-blasts-aussuper-over-corporate-governance-by-inertia-20261218-p61nj0",
+   "section": "companies",
+   "date": "2026-12-18",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$30 million",
+     "$440 billion"
+    ],
+    "names": [
+     "Federal Court",
+     "AustralianSuper",
+     "Justice David",
+     "Callaghan"
+    ]
+   }
+  },
+  {
+   "title": "Bar scandal secret everyone knows, but we can’t tell you",
+   "url": "https://www.afr.com/companies/professional-services/bar-scandal-secret-everyone-knows-but-we-can-t-tell-you-20261218-p61nh4",
+   "section": "companies",
+   "date": "2026-12-18",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Bar",
+     "Plus",
+     "Legora",
+     "JADE",
+     "Welcome",
+     "Legal Brief",
+     "Sign"
+    ]
+   }
+  },
+  {
+   "title": "Who regulates the KPMG regulator? Treasury, at last",
+   "url": "https://www.afr.com/companies/professional-services/who-regulates-the-kpmg-regulator-treasury-at-last-20261216-p61mp8",
+   "section": "companies",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Inside the $8.4b video game industry spawning the odd millionaire",
+   "url": "https://www.afr.com/companies/games-and-wagering/inside-the-8-4b-video-game-industry-spawning-the-odd-millionaire-20261218-p60w2r",
+   "section": "companies",
+   "date": "2026-12-18",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$16,000",
+     "$11,000"
+    ],
+    "names": [
+     "Computer",
+     "Bethany Rae Mal",
+     "Australian Financial ReviewThe Daily",
+     "Habit of Successful People"
+    ]
+   }
+  },
+  {
+   "title": "David Jones closes four more stores as bids land for upmarket retailer",
+   "url": "https://www.afr.com/companies/retail/anchorage-puts-forward-two-bids-for-david-jones-as-rivals-walk-20261217-p61mdv",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Payment delays leave homes in Labor’s $10b housing fund sitting empty",
+   "url": "https://www.afr.com/companies/infrastructure/payment-delays-leave-homes-in-labor-s-10b-housing-fund-sitting-empty-20261217-p61n6n",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Government deficits, AI spend pushing up interest rates, says ANZ CEO",
+   "url": "https://www.afr.com/companies/financial-services/government-deficits-ai-spend-pushing-up-interest-rates-says-anz-ceo-20261217-p61maj",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": [
+    "ANZ"
+   ]
+  },
+  {
+   "title": "Police raid lawyer, seize luxury goods in stolen $19m deposit scandal",
+   "url": "https://www.afr.com/companies/professional-services/police-raid-lawyer-seize-luxury-goods-in-stolen-19m-deposit-scandal-20261217-p61ncu",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Four Australians join Bank of America’s new MD class",
+   "url": "https://www.afr.com/companies/financial-services/four-australians-join-bank-of-america-s-new-md-class-20261217-p61nb5",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": [
+    "BOQ"
+   ]
+  },
+  {
+   "title": "Santos set for surge in LNG output with $21.6b Papua go-ahead",
+   "url": "https://www.afr.com/companies/energy/santos-set-for-surge-in-lng-output-with-21-6b-papua-go-ahead-20261217-p61ml3",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": [
+    "STO"
+   ]
+  },
+  {
+   "title": "The valuation gap in global shares",
+   "url": "https://www.afr.com/companies/financial-services/the-valuation-gap-in-global-shares-20261217-p61m8w",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Everyone is swimming naked: Rear Window’s 2026",
+   "url": "https://www.afr.com/companies/financial-services/everyone-is-swimming-naked-rear-window-s-2026-20261217-p61mbx",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "AustralianSuper leaks $3b as members move to rival advisers, platforms",
+   "url": "https://www.afr.com/companies/financial-services/australiansuper-leaks-3b-as-members-move-to-rival-advisers-platforms-20261216-p61mvl",
+   "section": "companies",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Westpac jolts investors with backflip on bad debt guidance",
+   "url": "https://www.afr.com/companies/financial-services/westpac-jolts-investors-with-backflip-on-bad-debt-guidance-20261216-p61mah",
+   "section": "companies",
+   "date": "2026-12-16",
+   "codes": [
+    "WBC"
+   ]
+  },
+  {
+   "title": "Behind Metrics Credit Partners’ year from hell",
+   "url": "https://www.afr.com/companies/financial-services/behind-metrics-credit-partners-year-from-hell-20261216-p61ls0",
+   "section": "companies",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Veteran fund manager Geoff Wilson pushes to expel former Clime boss",
+   "url": "https://www.afr.com/companies/financial-services/veteran-fund-manager-geoff-wilson-pushes-to-expel-former-clime-boss-20261216-p61msh",
+   "section": "companies",
+   "date": "2026-12-16",
+   "codes": [
+    "CIW"
+   ]
+  },
+  {
+   "title": "Gas shortage threat eases for Western Australia",
+   "url": "https://www.afr.com/companies/energy/gas-shortage-threat-eases-for-wa-20261217-p61mqq",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Health funds seek big premium increases despite affordability fears",
+   "url": "https://www.afr.com/companies/healthcare-and-fitness/health-funds-seek-big-premium-increases-despite-affordability-fears-20261217-p61mtv",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Analysts cut Woolworths’ first-half earnings by $390m amid cyber fallout",
+   "url": "https://www.afr.com/companies/retail/analysts-cut-woolworths-first-half-earnings-by-390m-amid-cyber-fallout-20261216-p61mef",
+   "section": "companies",
+   "date": "2026-12-16",
+   "codes": [
+    "WOW"
+   ]
+  },
+  {
+   "title": "Woolworths faces stock crisis as investigators target ‘criminal gangs’",
+   "url": "https://www.afr.com/companies/retail/woolworths-faces-stock-crisis-as-investigators-target-criminal-gangs-20261216-p61mkq",
+   "section": "companies",
+   "date": "2026-12-16",
+   "codes": [
+    "WOW"
+   ]
+  },
+  {
+   "title": "Australia’s AI ambitions need an intelligent fabric to scale",
+   "url": "https://www.afr.com/companies/telecommunications/australia-s-ai-ambitions-need-an-intelligent-fabric-to-scale-20261216-p61jtm",
+   "section": "companies",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Strong relationships in transport never break down",
+   "url": "https://www.afr.com/companies/transport/strong-relationships-in-transport-never-break-down-20261217-p61lnf",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "FlixBus plugs into ChatGPT to overtake Australian rivals",
+   "url": "https://www.afr.com/companies/transport/flixbus-plugs-into-chatgpt-to-overtake-australian-rivals-20261216-p61mk8",
+   "section": "companies",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Mulino launches external inquiry into TPB chairman Peter de Cure",
+   "url": "https://www.afr.com/companies/professional-services/mulino-launches-external-inquiry-into-tpb-chairman-peter-de-cure-20261217-p61nap",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": [
+    "PWR"
+   ]
+  },
+  {
+   "title": "Courts rush to protect powerful barristers in escort sex scandal",
+   "url": "https://www.afr.com/companies/professional-services/courts-rush-to-protect-powerful-barristers-in-escort-sex-scandal-20261217-p61n6v",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Lawsuit boom in prospect as litigation funders bulk-buy class actions",
+   "url": "https://www.afr.com/companies/professional-services/lawsuit-boom-in-prospect-as-litigation-funders-bulk-buy-class-actions-20261217-p61m7c",
+   "section": "companies",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Mulino urged to sack Peter de Cure over KPMG conflict failures",
+   "url": "https://www.afr.com/companies/professional-services/mulino-urged-to-sack-peter-de-cure-over-kpmg-conflict-failures-20261216-p61my0",
+   "section": "companies",
+   "date": "2026-12-16",
+   "codes": [
+    "PWR"
+   ]
+  },
+  {
+   "title": "Intelligence agencies couldn’t have prevented Bondi: report; Westpac tips negative GDP growth in December; Australia’s $7b cocaine boom",
+   "url": "https://www.afr.com/markets/equity-markets/intelligence-agencies-couldn-t-have-prevented-bondi-report-westpac-tips-negative-gdp-growth-in-december-australia-s-7b-cocaine-boom-20261218-p61nj5",
+   "section": "markets",
+   "date": "2026-12-18",
+   "codes": [
+    "WBC"
+   ],
+   "hints": {
+    "amounts": [
+     "$7 billion"
+    ],
+    "names": [
+     "Want",
+     "Review",
+     "Brief",
+     "Plus",
+     "Bell",
+     "Market Wrap",
+     "Bondi",
+     "Westpac"
+    ]
+   }
+  },
+  {
+   "title": "ASX closes flat; Santos moves on $21.6b Papua LNG project",
+   "url": "https://www.afr.com/markets/equity-markets/asx-to-fall-s-and-p-500-rebounds-from-early-weakness-20261217-p61n4b",
+   "section": "markets",
+   "date": "2026-12-17",
+   "codes": [
+    "STO"
+   ]
+  },
+  {
+   "title": "Jobless rate falls; Fortis fails to settle on eastern Sydney site; Westpac just put banks on brink, and worse may come",
+   "url": "https://www.afr.com/markets/equity-markets/jobless-rate-falls-fortis-fails-to-settle-on-eastern-sydney-site-westpac-just-put-banks-on-brink-and-worse-may-come-20261217-p61n8s",
+   "section": "markets",
+   "date": "2026-12-17",
+   "codes": [
+    "WBC"
+   ]
+  },
+  {
+   "title": "Airlie’s five market twists and stock picks for 2027",
+   "url": "https://www.afr.com/markets/equity-markets/airlie-s-five-market-twists-and-stock-picks-for-2027-20261216-p61mp0",
+   "section": "markets",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "ASX drops 1.3pc; AI sell-off threatens global stocks’ 2026 gains",
+   "url": "https://www.afr.com/markets/equity-markets/asx-to-fall-dow-slides-as-investor-angst-persists-20261216-p61mr7",
+   "section": "markets",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Beijing-owned agriculture giant fined $15m for market manipulation",
+   "url": "https://www.afr.com/markets/commodities/beijing-owned-agriculture-giant-fined-15m-for-market-manipulation-20261216-p61muq",
+   "section": "markets",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Origin Energy hacked; PM calls national cabinet on AI threats; Why the RBA ditched gold as a safe haven",
+   "url": "https://www.afr.com/markets/equity-markets/origin-energy-hacked-pm-calls-national-cabinet-on-ai-threats-why-the-rba-ditched-gold-as-a-safe-haven-20261216-p61mwe",
+   "section": "markets",
+   "date": "2026-12-16",
+   "codes": [
+    "ORG"
+   ]
+  },
+  {
+   "title": "Jobless rate dips to 4.8pc as lay-offs hit post-COVID peak",
+   "url": "https://www.afr.com/policy/economy/jobless-rate-dips-to-4-8pc-as-part-time-employment-surges-20261217-p61n62",
+   "section": "policy",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Western Australia’s sweetheart GST deal costs each taxpayer $1800",
+   "url": "https://www.afr.com/policy/economy/wa-gst-deal-to-cost-each-taxpayer-1800-20261217-p61n7p",
+   "section": "policy",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Cost of super tax breaks to surge past $90b as CGT concessions halve",
+   "url": "https://www.afr.com/policy/economy/cost-of-super-tax-breaks-to-surge-past-90b-as-cgt-concessions-halve-20261217-p61mt7",
+   "section": "policy",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Why interest rates are not as high as you think",
+   "url": "https://www.afr.com/policy/economy/why-interest-rates-are-not-as-high-as-you-think-20261217-p61m9c",
+   "section": "policy",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Australia may be on cusp of recession as ‘horrific’ growth data emerges",
+   "url": "https://www.afr.com/policy/economy/amp-tips-recession-as-business-indicator-flashes-red-20261216-p61mxv",
+   "section": "policy",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Labor urged to shut home-buying scheme as property prices tank",
+   "url": "https://www.afr.com/policy/economy/labor-urged-to-shut-home-buying-scheme-as-property-prices-tank-20261216-p61mtn",
+   "section": "policy",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "It’s not all on Jim. The states are making inflation worse, too",
+   "url": "https://www.afr.com/policy/economy/it-s-not-all-on-jim-the-states-are-making-inflation-worse-too-20261216-p61mct",
+   "section": "policy",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Consult before taxing, board advises Chalmers on red tape",
+   "url": "https://www.afr.com/policy/tax-and-super/consult-before-taxing-board-advises-chalmers-on-red-tape-20261216-p61n07",
+   "section": "policy",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Richard White accused of breaching settlement with Linda Rogan",
+   "url": "https://www.afr.com/technology/richard-white-accused-of-breaching-settlement-with-linda-rogan-20261217-p61n6x",
+   "section": "technology",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Holy cow! Agricultural smart collar start-up Halter hits $8b valuation",
+   "url": "https://www.afr.com/technology/holy-cow-agricultural-smart-collar-start-up-halter-hits-8b-valuation-20261216-p61m8b",
+   "section": "technology",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Digital insecurity is the bushfire that Labor must put out",
+   "url": "https://www.afr.com/technology/digital-insecurity-is-the-bushfire-that-labor-must-put-out-20261218-p61mts",
+   "section": "technology",
+   "date": "2026-12-18",
+   "codes": [
+    "WOW"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Maslow",
+     "Woolworths"
+    ]
+   }
+  },
+  {
+   "title": "Government and business must work together to fight AI hacks",
+   "url": "https://www.afr.com/technology/government-and-business-must-work-together-to-fight-ai-hacks-20261218-p61n7k",
+   "section": "technology",
+   "date": "2026-12-18",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Australia",
+     "Australians"
+    ]
+   }
+  },
+  {
+   "title": "There’s a cheaper way for business to find and fix AI hacks",
+   "url": "https://www.afr.com/technology/there-s-a-cheaper-way-for-business-to-find-and-fix-ai-hacks-20261217-p61muy",
+   "section": "technology",
+   "date": "2026-12-17",
+   "codes": []
+  },
+  {
+   "title": "Four ways AI-powered cyberattacks will get worse in 2027",
+   "url": "https://www.afr.com/technology/four-ways-ai-powered-cyberattacks-will-get-worse-in-2027-20261216-p61ms7",
+   "section": "technology",
+   "date": "2026-12-16",
+   "codes": []
+  },
+  {
+   "title": "Mining heir has quietly been buying up big in Perth real estate",
+   "url": "https://www.afr.com/property/commercial/mining-heir-has-quietly-been-buying-up-big-in-perth-real-estate-20261216-p61jb2",
+   "section": "property",
+   "date": "2026-12-16",
+   "codes": []
+  }
+ ],
+ "index": null,
+ "moves": {},
+ "top_movers": []
+}
