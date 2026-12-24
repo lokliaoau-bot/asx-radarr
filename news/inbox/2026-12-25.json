@@ -1,7 +1,7 @@
 {
  "schema": "afr-inbox-v1",
  "date": "2026-12-25",
- "collected_at": "2026-12-24T14:12:51+00:00",
+ "collected_at": "2026-12-24T15:07:48+00:00",
  "headlines": [
   {
    "title": "Nathan Tinkler buys NSW coal mine for second time in 11 years",
@@ -230,25 +230,6 @@
      "Australian",
      "Santa",
      "and Tuesday"
-    ]
-   }
-  },
-  {
-   "title": "Where to invest $50,000 for 2027 (and why boring might be best)",
-   "url": "https://www.afr.com/wealth/investing/where-to-invest-50-000-for-2027-and-why-boring-might-be-best-20261224-p61db5",
-   "section": "wealth",
-   "date": "2026-12-24",
-   "codes": [],
-   "hints": {
-    "amounts": [
-     "$50,000"
-    ],
-    "names": [
-     "Experts",
-     "AFR What",
-     "Assuming",
-     "Australian Financial ReviewThe Daily",
-     "Habit of Successful People"
     ]
    }
   },
@@ -605,6 +586,25 @@
    "section": "technology",
    "date": "2026-12-22",
    "codes": []
+  },
+  {
+   "title": "Where to invest $50,000 for 2027 (and why boring might be best)",
+   "url": "https://www.afr.com/wealth/investing/where-to-invest-50-000-for-2027-and-why-boring-might-be-best-20261224-p61db5",
+   "section": "wealth",
+   "date": "2026-12-24",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$50,000"
+    ],
+    "names": [
+     "Experts",
+     "AFR What",
+     "Assuming",
+     "Australian Financial ReviewThe Daily",
+     "Habit of Successful People"
+    ]
+   }
   }
  ],
  "index": null,
