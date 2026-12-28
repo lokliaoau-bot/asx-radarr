@@ -1,10 +1,10 @@
 {
  "collect": {
-  "at": "2026-12-28T17:04:57+00:00",
+  "at": "2026-12-28T18:12:13+00:00",
   "ok": true,
-  "info": "/home/runner/work/asx-radarr/asx-radarr/news/inbox/2026-12-29.json：AFR 标题 25 条（Street Talk 0 条，带线索 23 条），行情 0 只，ASX 200 None",
+  "info": "/home/runner/work/asx-radarr/asx-radarr/news/inbox/2026-12-29.json：AFR 标题 28 条（Street Talk 0 条，带线索 26 条），行情 0 只，ASX 200 None",
   "date": "2026-12-29",
-  "run": "https://github.com/lokliaoau-bot/asx-radarr/actions/runs/52343336475"
+  "run": "https://github.com/lokliaoau-bot/asx-radarr/actions/runs/52355188461"
  },
  "intake": {
   "at": "2026-10-30T07:09:35+00:00",

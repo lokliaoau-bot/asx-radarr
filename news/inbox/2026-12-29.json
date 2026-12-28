@@ -1,10 +1,52 @@
 {
  "schema": "afr-inbox-v1",
  "date": "2026-12-29",
- "collected_at": "2026-12-28T17:04:56+00:00",
+ "collected_at": "2026-12-28T18:12:11+00:00",
  "headlines": [
   {
-   "title": "Wall St opens lower, chip stocks slump anew",
+   "title": "Marks & Spencer hack delivers Woolworths a harsh reality check",
+   "url": "https://www.afr.com/chanticleer/marks-and-spencer-hack-delivers-woolworths-a-harsh-reality-check-20261229-p61oz1",
+   "section": "chanticleer",
+   "date": "2026-12-29",
+   "published": "2026-12-28T18:00:00+00:00",
+   "codes": [
+    "WOW"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Marks & Spencer",
+     "Woolworths",
+     "Australian",
+     "Amanda Bardwell",
+     "Let"
+    ]
+   }
+  },
+  {
+   "title": "Australia quietly hits China with 45pc steel tariff",
+   "url": "https://www.afr.com/policy/economy/australia-quietly-hits-china-with-45pc-steel-tariff-20261229-p61p0h",
+   "section": "policy",
+   "date": "2026-12-29",
+   "published": "2026-12-28T18:00:00+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "45 per cent"
+    ],
+    "names": [
+     "Albanese",
+     "Chinese",
+     "Productivity Commission",
+     "Asian",
+     "Industry Minister Tim Ayres",
+     "Australian Trade Remedies Commission",
+     "Australian"
+    ]
+   }
+  },
+  {
+   "title": "Wall Street lower, chip stocks slump anew",
    "url": "https://www.afr.com/markets/equity-markets/wall-st-opens-lower-chip-stocks-slump-anew-20261229-p61p3r",
    "section": "markets",
    "date": "2026-12-29",
@@ -127,124 +169,24 @@
    }
   },
   {
-   "title": "Equestrian events pitted against surfing in battle for Olympic sports",
-   "url": "https://www.afr.com/companies/sport/equestrian-events-pitted-against-surfing-in-battle-for-olympic-sports-20261228-p61n3g",
-   "section": "companies",
-   "date": "2026-12-28",
-   "published": "2026-12-27T22:44:18+00:00",
-   "codes": [],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Brisbane",
-     "Olympic and Paralympic Games"
-    ]
-   }
-  },
-  {
-   "title": "Economists tip house price falls in 2027. How far will they go?",
-   "url": "https://www.afr.com/property/residential/economists-tip-house-price-falls-in-2027-how-far-will-they-go-20261228-p61kfn",
-   "section": "property",
-   "date": "2026-12-28",
-   "published": "2026-12-27T18:45:05+00:00",
-   "codes": [],
-   "hints": {
-    "amounts": [
-     "10 per cent"
-    ],
-    "names": [
-     "Major",
-     "SQM Research",
-     "Westpac"
-    ]
-   }
-  },
-  {
-   "title": "A vast outback oilfield promises to ease Australia’s fuel crisis",
-   "url": "https://www.afr.com/companies/energy/a-vast-outback-oil-field-promises-to-ease-australia-s-fuel-crisis-20261228-p61cu1",
-   "section": "companies",
-   "date": "2026-12-28",
-   "published": "2026-12-27T18:00:00+00:00",
-   "codes": [
-    "OMA"
-   ],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Omega Oil & Gas",
-     "Trevor Brown",
-     "Taroom Trough",
-     "Australia",
-     "Grace Mary Media Co",
-     "Brisbane",
-     "United States",
-     "Denmark"
-    ]
-   }
-  },
-  {
-   "title": "‘The P in KPMG now stands for prison’ as new rules lock in partners",
-   "url": "https://www.afr.com/companies/professional-services/the-p-in-kpmg-now-stands-for-prison-as-new-rules-lock-in-partners-20261228-p61o8t",
-   "section": "companies",
-   "date": "2026-12-28",
-   "codes": [],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "KPMG",
-     "Bethany Rae When KPMG Australia",
-     "New York",
-     "Instead",
-     "John Sams",
-     "Australian Financial ReviewThe Daily",
-     "Habit of Successful People"
-    ]
-   }
-  },
-  {
-   "title": "David Jones collapsed while this 177-year-old retailer is thriving",
-   "url": "https://www.afr.com/companies/retail/david-jones-collapsed-while-this-177-year-old-retailer-is-thriving-20261228-p61jn4",
-   "section": "companies",
-   "date": "2026-12-28",
-   "codes": [
-    "MYR"
-   ],
-   "hints": {
-    "amounts": [
-     "$98 million"
-    ],
-    "names": [
-     "Seven",
-     "Harris Scarfe",
-     "David Jones",
-     "Adelaide",
-     "Burdened",
-     "Queensland",
-     "Greenlit Brands",
-     "Myer"
-    ]
-   }
-  },
-  {
-   "title": "Bathla plots a comeback ‘as if nothing happened’",
-   "url": "https://www.afr.com/property/residential/bathla-plots-a-comeback-as-if-nothing-had-happened-amid-the-wreckage-20261228-p61mc7",
-   "section": "property",
+   "title": "Should I take cash from my SMSF before death to cut my kids’ tax bill?",
+   "url": "https://www.afr.com/wealth/personal-finance/should-i-take-cash-from-my-smsf-before-death-to-cut-my-kids-tax-bill-20261228-p61nxu",
+   "section": "wealth",
    "date": "2026-12-28",
    "codes": [],
    "hints": {
     "amounts": [
-     "$3 billion",
-     "$2.5 million"
+     "$123,380",
+     "$3.4 million",
+     "89 per cent",
+     "$110,000"
     ],
     "names": [
-     "Bathla",
-     "Bhart Bhushan",
-     "AFR",
-     "Sydney",
-     "Dural",
-     "SUVs",
-     "Australian Financial ReviewThe Daily",
-     "Habit of Successful People"
+     "CGT",
+     "ComSuper",
+     "SMSF",
+     "Australian",
+     "About"
     ]
    }
   },
@@ -343,6 +285,72 @@
    }
   },
   {
+   "title": "Bathla plots a comeback ‘as if nothing had happened’ amid the wreckage",
+   "url": "https://www.afr.com/property/residential/bathla-plots-a-comeback-as-if-nothing-had-happened-amid-the-wreckage-20261228-p61mc7",
+   "section": "property",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$3 billion",
+     "$2.5 million"
+    ],
+    "names": [
+     "Bathla",
+     "Bhart Bhushan",
+     "AFR",
+     "Sydney",
+     "Dural",
+     "SUVs",
+     "Australian Financial ReviewThe Daily",
+     "Habit of Successful People"
+    ]
+   }
+  },
+  {
+   "title": "‘The P in KPMG now stands for prison’ as new rules lock in partners",
+   "url": "https://www.afr.com/companies/professional-services/the-p-in-kpmg-now-stands-for-prison-as-new-rules-lock-in-partners-20261228-p61o8t",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "KPMG",
+     "Bethany Rae When KPMG Australia",
+     "New York",
+     "Instead",
+     "John Sams",
+     "Australian Financial ReviewThe Daily",
+     "Habit of Successful People"
+    ]
+   }
+  },
+  {
+   "title": "David Jones collapsed while this 177-year-old retailer is thriving",
+   "url": "https://www.afr.com/companies/retail/david-jones-collapsed-while-this-177-year-old-retailer-is-thriving-20261228-p61jn4",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": [
+    "MYR"
+   ],
+   "hints": {
+    "amounts": [
+     "$98 million"
+    ],
+    "names": [
+     "Seven",
+     "Harris Scarfe",
+     "David Jones",
+     "Adelaide",
+     "Burdened",
+     "Queensland",
+     "Greenlit Brands",
+     "Myer"
+    ]
+   }
+  },
+  {
    "title": "‘Strain and hardship’: Smorgon to exit gold mine, grow funds management",
    "url": "https://www.afr.com/companies/financial-services/strain-and-hardship-smorgon-to-exit-gold-mine-grow-funds-management-20261228-p61nvj",
    "section": "companies",
@@ -427,6 +435,23 @@
    }
   },
   {
+   "title": "Economists tip house price falls in 2027. How far will they go?",
+   "url": "https://www.afr.com/property/residential/economists-tip-house-price-falls-in-2027-how-far-will-they-go-20261228-p61kfn",
+   "section": "property",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "10 per cent"
+    ],
+    "names": [
+     "Major",
+     "SQM Research",
+     "Westpac"
+    ]
+   }
+  },
+  {
    "title": "Developers head north where approvals are faster, land is cheaper",
    "url": "https://www.afr.com/property/residential/developers-head-north-where-approvals-are-faster-land-is-cheaper-20261228-p61l3u",
    "section": "property",
@@ -461,6 +486,42 @@
      "Ibis Budget",
      "Sydney",
      "Dressed"
+    ]
+   }
+  },
+  {
+   "title": "Equestrian events pitted against surfing in battle for Olympic sports",
+   "url": "https://www.afr.com/companies/sport/equestrian-events-pitted-against-surfing-in-battle-for-olympic-sports-20261228-p61n3g",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Brisbane",
+     "Olympic and Paralympic Games"
+    ]
+   }
+  },
+  {
+   "title": "A vast outback oilfield promises to ease Australia’s fuel crisis",
+   "url": "https://www.afr.com/companies/energy/a-vast-outback-oil-field-promises-to-ease-australia-s-fuel-crisis-20261228-p61cu1",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": [
+    "OMA"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Omega Oil & Gas",
+     "Trevor Brown",
+     "Taroom Trough",
+     "Australia",
+     "Grace Mary Media Co",
+     "Brisbane",
+     "United States",
+     "Denmark"
     ]
    }
   },
