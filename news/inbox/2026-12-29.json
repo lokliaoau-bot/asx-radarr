@@ -1,0 +1,478 @@
+{
+ "schema": "afr-inbox-v1",
+ "date": "2026-12-29",
+ "collected_at": "2026-12-28T17:04:56+00:00",
+ "headlines": [
+  {
+   "title": "Wall St opens lower, chip stocks slump anew",
+   "url": "https://www.afr.com/markets/equity-markets/wall-st-opens-lower-chip-stocks-slump-anew-20261229-p61p3r",
+   "section": "markets",
+   "date": "2026-12-29",
+   "published": "2026-12-28T15:11:21+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "AEDT",
+     "President Donald Trump",
+     "China",
+     "Cuba"
+    ]
+   }
+  },
+  {
+   "title": "Tribeca LOYAL wins Sydney-Hobart after late challenge",
+   "url": "https://www.afr.com/companies/sport/tribeca-loyal-wins-sydney-hobart-after-late-challenge-20261228-p61p2u",
+   "section": "companies",
+   "date": "2026-12-28",
+   "published": "2026-12-28T08:29:41+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Tribeca LOYAL",
+     "Sydney",
+     "Hobart Yacht Race",
+     "InfoTrack",
+     "Skippered",
+     "Anthony Bell",
+     "Master Lock Comanche"
+    ]
+   }
+  },
+  {
+   "title": "‘Rape and pillage’: Bathla founder’s lawyer attacks secured creditors",
+   "url": "https://www.afr.com/property/residential/rape-and-pillage-bathla-founder-s-lawyer-attacks-secured-creditors-20261228-p61oq5",
+   "section": "property",
+   "date": "2026-12-28",
+   "published": "2026-12-28T05:00:00+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Last",
+     "Australian Financial Review",
+     "Bhushan",
+     "Stewart Levitt",
+     "Australian Financial ReviewThe Daily",
+     "Habit of Successful People"
+    ]
+   }
+  },
+  {
+   "title": "Popular mortgage platform struggles to return days after cyberattack",
+   "url": "https://www.afr.com/companies/financial-services/popular-mortgage-platform-struggles-to-return-days-after-cyberattack-20261228-p61p0m",
+   "section": "companies",
+   "date": "2026-12-28",
+   "published": "2026-12-28T02:30:00+00:00",
+   "codes": [
+    "CBA",
+    "ANZ",
+    "AMP"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Simpology",
+     "Commonwealth Bank",
+     "ANZ and AMP Bank",
+     "Mortgage Choice",
+     "Loanapp"
+    ]
+   }
+  },
+  {
+   "title": "ASX to extend Santa rally as US-China truce rollover lifts Wall Street",
+   "url": "https://www.afr.com/markets/equity-markets/asx-to-extend-santa-rally-as-us-china-truce-rollover-lifts-wall-street-20261228-p61oz0",
+   "section": "markets",
+   "date": "2026-12-28",
+   "published": "2026-12-28T02:05:18+00:00",
+   "codes": [
+    "SFM"
+   ],
+   "hints": {
+    "amounts": [
+     "0.8 per cent",
+     "3.5 per cent"
+    ],
+    "names": [
+     "Australian",
+     "Wall Street",
+     "Futures",
+     "S&P",
+     "Index",
+     "Santa"
+    ]
+   }
+  },
+  {
+   "title": "‘The P in KPMG now stands for prison’; Bathla plots a comeback; Greg Chappell on wealth, regret and starting over at 45",
+   "url": "https://www.afr.com/markets/equity-markets/the-p-in-kpmg-now-stands-for-prison-bathla-plots-a-comeback-greg-chappell-on-wealth-regret-and-starting-over-at-45-20261228-p61p0a",
+   "section": "markets",
+   "date": "2026-12-28",
+   "published": "2026-12-28T01:02:24+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Want",
+     "Review",
+     "Brief",
+     "Plus",
+     "Bell",
+     "Market Wrap",
+     "KPMG",
+     "Bathla"
+    ]
+   }
+  },
+  {
+   "title": "Equestrian events pitted against surfing in battle for Olympic sports",
+   "url": "https://www.afr.com/companies/sport/equestrian-events-pitted-against-surfing-in-battle-for-olympic-sports-20261228-p61n3g",
+   "section": "companies",
+   "date": "2026-12-28",
+   "published": "2026-12-27T22:44:18+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Brisbane",
+     "Olympic and Paralympic Games"
+    ]
+   }
+  },
+  {
+   "title": "Economists tip house price falls in 2027. How far will they go?",
+   "url": "https://www.afr.com/property/residential/economists-tip-house-price-falls-in-2027-how-far-will-they-go-20261228-p61kfn",
+   "section": "property",
+   "date": "2026-12-28",
+   "published": "2026-12-27T18:45:05+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "10 per cent"
+    ],
+    "names": [
+     "Major",
+     "SQM Research",
+     "Westpac"
+    ]
+   }
+  },
+  {
+   "title": "A vast outback oilfield promises to ease Australia’s fuel crisis",
+   "url": "https://www.afr.com/companies/energy/a-vast-outback-oil-field-promises-to-ease-australia-s-fuel-crisis-20261228-p61cu1",
+   "section": "companies",
+   "date": "2026-12-28",
+   "published": "2026-12-27T18:00:00+00:00",
+   "codes": [
+    "OMA"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Omega Oil & Gas",
+     "Trevor Brown",
+     "Taroom Trough",
+     "Australia",
+     "Grace Mary Media Co",
+     "Brisbane",
+     "United States",
+     "Denmark"
+    ]
+   }
+  },
+  {
+   "title": "‘The P in KPMG now stands for prison’ as new rules lock in partners",
+   "url": "https://www.afr.com/companies/professional-services/the-p-in-kpmg-now-stands-for-prison-as-new-rules-lock-in-partners-20261228-p61o8t",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "KPMG",
+     "Bethany Rae When KPMG Australia",
+     "New York",
+     "Instead",
+     "John Sams",
+     "Australian Financial ReviewThe Daily",
+     "Habit of Successful People"
+    ]
+   }
+  },
+  {
+   "title": "David Jones collapsed while this 177-year-old retailer is thriving",
+   "url": "https://www.afr.com/companies/retail/david-jones-collapsed-while-this-177-year-old-retailer-is-thriving-20261228-p61jn4",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": [
+    "MYR"
+   ],
+   "hints": {
+    "amounts": [
+     "$98 million"
+    ],
+    "names": [
+     "Seven",
+     "Harris Scarfe",
+     "David Jones",
+     "Adelaide",
+     "Burdened",
+     "Queensland",
+     "Greenlit Brands",
+     "Myer"
+    ]
+   }
+  },
+  {
+   "title": "Bathla plots a comeback ‘as if nothing happened’",
+   "url": "https://www.afr.com/property/residential/bathla-plots-a-comeback-as-if-nothing-had-happened-amid-the-wreckage-20261228-p61mc7",
+   "section": "property",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$3 billion",
+     "$2.5 million"
+    ],
+    "names": [
+     "Bathla",
+     "Bhart Bhushan",
+     "AFR",
+     "Sydney",
+     "Dural",
+     "SUVs",
+     "Australian Financial ReviewThe Daily",
+     "Habit of Successful People"
+    ]
+   }
+  },
+  {
+   "title": "17 stock tips from top fundies – and their big market trends for 2027",
+   "url": "https://www.afr.com/chanticleer/17-stock-tips-from-top-fundies-and-their-big-market-trends-for-2027-20261228-p61o6x",
+   "section": "chanticleer",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Stock",
+     "Australia",
+     "Between"
+    ]
+   }
+  },
+  {
+   "title": "Think you can outsmart the AFR? Here are our 18 predictions for 2027",
+   "url": "https://www.afr.com/policy/economy/think-you-can-outsmart-the-afr-here-are-our-18-predictions-for-2027-20261228-p61j8j",
+   "section": "policy",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "You",
+     "Rachael Bolton In",
+     "Riemann",
+     "Australian",
+     "Bitcoin",
+     "Dutch",
+     "Middle Eastern",
+     "Australian Financial ReviewThe Daily"
+    ]
+   }
+  },
+  {
+   "title": "How Sydney Harbour beat the odds to become swimmable again",
+   "url": "https://www.afr.com/companies/healthcare-and-fitness/how-sydney-harbour-beat-the-odds-to-become-swimmable-again-20261228-p61lnh",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "City of Ryde Councillor Penny Pedersen",
+     "Alexi Gilchrist",
+     "Parramatta River Catchment Group",
+     "Putney Park Swim Site",
+     "Parramatta River",
+     "Dominic Lorrimer Deep",
+     "Australian Museum",
+     "Professor Shane Ahyong"
+    ]
+   }
+  },
+  {
+   "title": "Virgin stuck in the middle as VietJet threatens to make flying cheap",
+   "url": "https://www.afr.com/companies/transport/virgin-stuck-in-the-middle-as-vietjet-threatens-to-make-flying-cheap-20261228-p61gs6",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": [
+    "VGN"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Virgin",
+     "Dave Emerson",
+     "Madame Thao",
+     "VietJet",
+     "Bethany Rae",
+     "Virgin Australia",
+     "Australian Financial ReviewThe Daily",
+     "Habit of Successful People"
+    ]
+   }
+  },
+  {
+   "title": "The 10 worst buzzwords that defined corporate jargon in 2026",
+   "url": "https://www.afr.com/companies/professional-services/humanwashing-how-ai-ate-the-english-language-in-2026-20261228-p61j78",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Artificial",
+     "Bethany Rae This",
+     "Beyond",
+     "Australian Financial ReviewThe Daily",
+     "Habit of Successful People"
+    ]
+   }
+  },
+  {
+   "title": "‘Strain and hardship’: Smorgon to exit gold mine, grow funds management",
+   "url": "https://www.afr.com/companies/financial-services/strain-and-hardship-smorgon-to-exit-gold-mine-grow-funds-management-20261228-p61nvj",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": [
+    "VIG",
+    "AGC"
+   ],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Victor Smorgon Group",
+     "Australian",
+     "Chinese",
+     "VSG",
+     "Peter Edwards",
+     "Chris",
+     "Byrne"
+    ]
+   }
+  },
+  {
+   "title": "No successor, no easy fix as NAB’s Andrew Irvine bats to survive",
+   "url": "https://www.afr.com/companies/financial-services/no-successor-no-easy-fix-as-nab-s-andrew-irvine-bats-to-survive-20261226-p61nvh",
+   "section": "companies",
+   "date": "2026-12-26",
+   "codes": [
+    "NAB"
+   ]
+  },
+  {
+   "title": "Labor’s NDIS freeze puts promised disability pay rises at risk",
+   "url": "https://www.afr.com/policy/economy/labor-s-ndis-freeze-puts-promised-disability-pay-rises-at-risk-20261228-p61ovo",
+   "section": "policy",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "27 per cent",
+     "35 per cent"
+    ],
+    "names": [
+     "Labor",
+     "National Disability Insurance Scheme",
+     "Disability",
+     "NDIS",
+     "Fair Work Commission"
+    ]
+   }
+  },
+  {
+   "title": "Economic indicators for 2027 are flashing red",
+   "url": "https://www.afr.com/policy/economy/economic-indicators-for-2027-are-flashing-red-20261228-p61kqz",
+   "section": "policy",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "You",
+     "Paul Keating",
+     "Don Russell",
+     "Australia",
+     "Economic",
+     "Prime Minister Anthony Albanese and Treasurer",
+     "Jim Chalmers",
+     "Australian Financial ReviewThe Daily"
+    ]
+   }
+  },
+  {
+   "title": "The postcode lottery behind Australia’s summer power bills",
+   "url": "https://www.afr.com/policy/energy-and-climate/the-postcode-lottery-behind-australia-s-summer-power-bills-20261228-p61mu4",
+   "section": "policy",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Australia"
+    ]
+   }
+  },
+  {
+   "title": "Developers head north where approvals are faster, land is cheaper",
+   "url": "https://www.afr.com/property/residential/developers-head-north-where-approvals-are-faster-land-is-cheaper-20261228-p61l3u",
+   "section": "property",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Sammut Group",
+     "Gold Coast",
+     "Sydney",
+     "Faster",
+     "Allen and Julian Sammut",
+     "Sunshine State"
+    ]
+   }
+  },
+  {
+   "title": "Greg Chappell on wealth, regret and starting over at 45",
+   "url": "https://www.afr.com/companies/sport/greg-chappell-s-blueprint-for-focus-business-and-bouncing-back-20261228-p61dz8",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Former",
+     "Greg Chappell",
+     "Mantra On Sydney Airport",
+     "Chappell",
+     "Dominic Lorrimer The",
+     "Ibis Budget",
+     "Sydney",
+     "Dressed"
+    ]
+   }
+  },
+  {
+   "title": "The comeback kids: Investors’ hottest trades for 2027",
+   "url": "https://www.afr.com/markets/equity-markets/the-comeback-kids-investors-hottest-trades-for-2027-20261226-p61mzh",
+   "section": "markets",
+   "date": "2026-12-26",
+   "codes": []
+  }
+ ],
+ "index": null,
+ "moves": {},
+ "top_movers": []
+}
