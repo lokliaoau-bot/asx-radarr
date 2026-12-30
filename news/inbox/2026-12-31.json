@@ -1,0 +1,483 @@
+{
+ "schema": "afr-inbox-v1",
+ "date": "2026-12-31",
+ "collected_at": "2026-12-30T14:37:41+00:00",
+ "headlines": [
+  {
+   "title": "Cyber incident leaves MyBudget clients locked out for more than a week",
+   "url": "https://www.afr.com/companies/financial-services/cyber-incident-leaves-mybudget-clients-locked-out-for-more-than-a-week-20261230-p61pc8",
+   "section": "companies",
+   "date": "2026-12-30",
+   "published": "2026-12-30T05:56:57+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Thousands",
+     "MyBudget",
+     "Frustrated",
+     "Facebook"
+    ]
+   }
+  },
+  {
+   "title": "Once worth $6b, battery tech hopeful Novonix on brink of collapse",
+   "url": "https://www.afr.com/companies/energy/once-worth-6b-battery-tech-hopeful-novonix-on-brink-of-collapse-20261230-p61pdq",
+   "section": "companies",
+   "date": "2026-12-30",
+   "published": "2026-12-30T05:00:00+00:00",
+   "codes": [
+    "NVX"
+   ],
+   "hints": {
+    "amounts": [
+     "$6 billion",
+     "$10.7 million"
+    ],
+    "names": [
+     "Novonix",
+     "New Jersey",
+     "Yorkville Advisors"
+    ]
+   }
+  },
+  {
+   "title": "MilkRun leads Woolworths’ slow road back online",
+   "url": "https://www.afr.com/companies/retail/milkrun-leads-woolworths-slow-road-back-online-20261230-p61pbu",
+   "section": "companies",
+   "date": "2026-12-30",
+   "published": "2026-12-30T03:40:08+00:00",
+   "codes": [
+    "WOW"
+   ],
+   "hints": {
+    "amounts": [
+     "$1.1 billion",
+     "$10 million"
+    ],
+    "names": [
+     "Woolworths",
+     "MilkRun"
+    ]
+   }
+  },
+  {
+   "title": "NextDC’s spurned suitors accuse CEO of soliciting their interest",
+   "url": "https://www.afr.com/companies/financial-services/nextdc-s-spurned-suitors-accuse-ceo-of-soliciting-their-interest-20261230-p61pcc",
+   "section": "companies",
+   "date": "2026-12-30",
+   "published": "2026-12-30T03:11:06+00:00",
+   "codes": [
+    "NXT"
+   ],
+   "hints": {
+    "amounts": [
+     "$3 billion"
+    ],
+    "names": [
+     "American",
+     "NextDC",
+     "Craig Scroggie",
+     "Digital Realty",
+     "Scroggie",
+     "Andy Power"
+    ]
+   }
+  },
+  {
+   "title": "The student loan loophole rewarding forgetful expats",
+   "url": "https://www.afr.com/policy/tax-and-super/the-student-loan-loophole-rewarding-forgetful-expats-20261230-p61p96",
+   "section": "policy",
+   "date": "2026-12-30",
+   "published": "2026-12-30T00:31:50+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$16 billion"
+    ],
+    "names": [
+     "Australian",
+     "London",
+     "Dubai",
+     "Australian Taxation Office",
+     "Australia",
+     "Albanese"
+    ]
+   }
+  },
+  {
+   "title": "ASX Santa rally ends as traders desert real estate stocks",
+   "url": "https://www.afr.com/markets/equity-markets/asx-snaps-santa-rally-as-property-stocks-slump-20261230-p61pbi",
+   "section": "markets",
+   "date": "2026-12-30",
+   "published": "2026-12-29T23:56:36+00:00",
+   "codes": [
+    "SFM"
+   ],
+   "hints": {
+    "amounts": [
+     "1 per cent",
+     "0.4 per cent"
+    ],
+    "names": [
+     "Australian",
+     "S&P",
+     "Index",
+     "AFR Real Economy Index"
+    ]
+   }
+  },
+  {
+   "title": "Lithium producer IGO caps year of asset sales with $97m tax bill",
+   "url": "https://www.afr.com/companies/mining/lithium-producer-igo-caps-year-of-asset-sales-with-97m-tax-bill-20261230-p61ejt",
+   "section": "companies",
+   "date": "2026-12-30",
+   "published": "2026-12-29T23:49:40+00:00",
+   "codes": [
+    "IGO"
+   ],
+   "hints": {
+    "amounts": [
+     "$100 million",
+     "$239 million"
+    ],
+    "names": [
+     "IGO",
+     "Western Australian",
+     "Chinese",
+     "Tianqi",
+     "Australian Taxation Office",
+     "Tianqi Lithium Energy Australia"
+    ]
+   }
+  },
+  {
+   "title": "The 10 wealth questions every couple should ask, from their 20s to 60s",
+   "url": "https://www.afr.com/wealth/personal-finance/the-10-wealth-questions-every-couple-should-ask-from-their-20s-to-60s-20261230-p61efw",
+   "section": "wealth",
+   "date": "2026-12-30",
+   "published": "2026-12-29T18:00:00+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Discussing",
+     "Bethany Rae Financial",
+     "Christmas",
+     "Karen Eley",
+     "What",
+     "Australian Financial ReviewThe Daily",
+     "Habit of Successful People"
+    ]
+   }
+  },
+  {
+   "title": "Google system breached by hacker who stole Gemini AI code",
+   "url": "https://www.afr.com/technology/google-system-breached-by-hacker-who-stole-gemini-ai-code-20261230-p61pab",
+   "section": "technology",
+   "date": "2026-12-30",
+   "published": "2026-12-29T16:57:37+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Alphabet",
+     "Google",
+     "Gemini",
+     "Hydrogen and Gemini",
+     "Carbon",
+     "AEDT",
+     "Christmas"
+    ]
+   }
+  },
+  {
+   "title": "Wall St slips with AI in focus after Google hack",
+   "url": "https://www.afr.com/markets/equity-markets/wall-street-churns-us-bonds-fall-as-fed-minutes-awaited-20261230-p61pa9",
+   "section": "markets",
+   "date": "2026-12-30",
+   "published": "2026-12-29T15:13:37+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Stocks",
+     "New York",
+     "Bond",
+     "S&P",
+     "Alphabet",
+     "Google",
+     "Gemini AI",
+     "Chipmakers"
+    ]
+   }
+  },
+  {
+   "title": "Cannon-Brookes’ green tower is blazing all night",
+   "url": "https://www.afr.com/property/commercial/why-cannon-brookes-green-tower-is-blazing-all-night-20261229-p61p5p",
+   "section": "property",
+   "date": "2026-12-29",
+   "published": "2026-12-29T09:00:00+00:00",
+   "codes": []
+  },
+  {
+   "title": "Opinion | Cuba is a reminder Australia can’t rely on America forever",
+   "url": "https://www.afr.com/policy/foreign-affairs/cuba-is-a-reminder-australia-can-t-rely-on-america-forever-20261229-p61p7u",
+   "section": "policy",
+   "date": "2026-12-29",
+   "codes": []
+  },
+  {
+   "title": "Trump’s Cuba attack is all about his legacy",
+   "url": "https://www.afr.com/chanticleer/trump-s-cuba-attack-is-all-about-his-legacy-20261229-p61p4k",
+   "section": "chanticleer",
+   "date": "2026-12-29",
+   "codes": []
+  },
+  {
+   "title": "Marks & Spencer hack delivers Woolworths a harsh reality check",
+   "url": "https://www.afr.com/chanticleer/marks-and-spencer-hack-delivers-woolworths-a-harsh-reality-check-20261229-p61oz1",
+   "section": "chanticleer",
+   "date": "2026-12-29",
+   "codes": [
+    "WOW"
+   ]
+  },
+  {
+   "title": "17 stock tips from top fundies – and their big market trends for 2027",
+   "url": "https://www.afr.com/chanticleer/17-stock-tips-from-top-fundies-and-their-big-market-trends-for-2027-20261228-p61o6x",
+   "section": "chanticleer",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "A vast outback oilfield promises to ease Australia’s fuel crisis",
+   "url": "https://www.afr.com/companies/energy/a-vast-outback-oil-field-promises-to-ease-australia-s-fuel-crisis-20261228-p61cu1",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Greg Chappell on wealth, regret and starting over at 45",
+   "url": "https://www.afr.com/companies/sport/greg-chappell-s-blueprint-for-focus-business-and-bouncing-back-20261228-p61dz8",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Think you can outsmart the AFR? Here are our 18 predictions for 2027",
+   "url": "https://www.afr.com/policy/economy/think-you-can-outsmart-the-afr-here-are-our-18-predictions-for-2027-20261228-p61j8j",
+   "section": "policy",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "The 10 worst buzzwords that defined corporate jargon in 2026",
+   "url": "https://www.afr.com/companies/professional-services/humanwashing-how-ai-ate-the-english-language-in-2026-20261228-p61j78",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Flat Boxing Day sales an ominous sign, says Gerry Harvey",
+   "url": "https://www.afr.com/companies/retail/flat-boxing-day-sales-an-ominous-sign-says-gerry-harvey-20261229-p61p0t",
+   "section": "companies",
+   "date": "2026-12-29",
+   "codes": [
+    "HVN"
+   ]
+  },
+  {
+   "title": "NextDC rejects Goodman, Digital Realty control push",
+   "url": "https://www.afr.com/technology/nextdc-rejects-goodman-digital-reality-takeover-20261229-p61p4u",
+   "section": "technology",
+   "date": "2026-12-29",
+   "codes": [
+    "NXT",
+    "GMG"
+   ]
+  },
+  {
+   "title": "Bathla founder’s lawyer says secured creditors ‘rape and pillage’ assets",
+   "url": "https://www.afr.com/property/residential/rape-and-pillage-bathla-founder-s-lawyer-attacks-secured-creditors-20261228-p61oq5",
+   "section": "property",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Bathla plots a comeback ‘as if nothing had happened’ amid the wreckage",
+   "url": "https://www.afr.com/property/residential/bathla-plots-a-comeback-as-if-nothing-had-happened-amid-the-wreckage-20261228-p61mc7",
+   "section": "property",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Virgin stuck in the middle as VietJet threatens to make flying cheap",
+   "url": "https://www.afr.com/companies/transport/virgin-stuck-in-the-middle-as-vietjet-threatens-to-make-flying-cheap-20261228-p61gs6",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": [
+    "VGN"
+   ]
+  },
+  {
+   "title": "‘The P in KPMG now stands for prison’ as new rules lock in partners",
+   "url": "https://www.afr.com/companies/professional-services/the-p-in-kpmg-now-stands-for-prison-as-new-rules-lock-in-partners-20261228-p61o8t",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Here’s a radical thought. Why not take NextDC’s suitors at their word?",
+   "url": "https://www.afr.com/markets/equity-markets/here-s-a-radical-thought-why-not-take-nextdc-s-suitors-at-their-word-20261229-p61p6x",
+   "section": "markets",
+   "date": "2026-12-29",
+   "codes": [
+    "NXT"
+   ]
+  },
+  {
+   "title": "Australia quietly hits China with 45pc steel tariff",
+   "url": "https://www.afr.com/policy/economy/australia-quietly-hits-china-with-45pc-steel-tariff-20261229-p61p0h",
+   "section": "policy",
+   "date": "2026-12-29",
+   "codes": []
+  },
+  {
+   "title": "Albanese calls for de-escalation as DFAT issues Cuba travel ban",
+   "url": "https://www.afr.com/policy/foreign-affairs/albanese-calls-for-de-escalation-as-dfat-issues-cuba-travel-ban-20261229-p61p5i",
+   "section": "policy",
+   "date": "2026-12-29",
+   "codes": []
+  },
+  {
+   "title": "Labor’s NDIS freeze puts promised disability pay rises at risk",
+   "url": "https://www.afr.com/policy/economy/labor-s-ndis-freeze-puts-promised-disability-pay-rises-at-risk-20261228-p61ovo",
+   "section": "policy",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Economic indicators for 2027 are flashing red",
+   "url": "https://www.afr.com/policy/economy/economic-indicators-for-2027-are-flashing-red-20261228-p61kqz",
+   "section": "policy",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "The postcode lottery behind Australia’s summer power bills",
+   "url": "https://www.afr.com/policy/energy-and-climate/the-postcode-lottery-behind-australia-s-summer-power-bills-20261228-p61mu4",
+   "section": "policy",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Economists tip house price falls in 2027. How far will they go?",
+   "url": "https://www.afr.com/property/residential/economists-tip-house-price-falls-in-2027-how-far-will-they-go-20261228-p61kfn",
+   "section": "property",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Should I take cash from my SMSF before death to cut my kids’ tax bill?",
+   "url": "https://www.afr.com/wealth/personal-finance/should-i-take-cash-from-my-smsf-before-death-to-cut-my-kids-tax-bill-20261228-p61nxu",
+   "section": "wealth",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "How Sydney Harbour beat the odds to become swimmable again",
+   "url": "https://www.afr.com/companies/healthcare-and-fitness/how-sydney-harbour-beat-the-odds-to-become-swimmable-again-20261228-p61lnh",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "EV company Janus pulls trucks off the road after ‘thermal event’",
+   "url": "https://www.afr.com/companies/transport/ev-company-janus-pulls-trucks-off-the-road-after-thermal-event-20261229-p61p89",
+   "section": "companies",
+   "date": "2026-12-29",
+   "codes": [
+    "JNS"
+   ]
+  },
+  {
+   "title": "Tribeca LOYAL wins Sydney-Hobart after late challenge",
+   "url": "https://www.afr.com/companies/sport/tribeca-loyal-wins-sydney-hobart-after-late-challenge-20261228-p61p2u",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Popular mortgage platform struggles to return days after cyberattack",
+   "url": "https://www.afr.com/companies/financial-services/popular-mortgage-platform-struggles-to-return-days-after-cyberattack-20261228-p61p0m",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Equestrian events pitted against surfing in battle for Olympic sports",
+   "url": "https://www.afr.com/companies/sport/equestrian-events-pitted-against-surfing-in-battle-for-olympic-sports-20261228-p61n3g",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Smorgon to exit gold mine, grow funds management despite ‘strain and hardship’",
+   "url": "https://www.afr.com/companies/financial-services/strain-and-hardship-smorgon-to-exit-gold-mine-grow-funds-management-20261228-p61nvj",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "David Jones collapsed while this 177-year-old retailer is thriving",
+   "url": "https://www.afr.com/companies/retail/david-jones-collapsed-while-this-177-year-old-retailer-is-thriving-20261228-p61jn4",
+   "section": "companies",
+   "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "ASX defensive stocks lead rally and rare earths jump",
+   "url": "https://www.afr.com/markets/equity-markets/asx-opens-higher-to-extend-santa-rally-but-janus-electric-dives-20261229-p61p5d",
+   "section": "markets",
+   "date": "2026-12-29",
+   "codes": []
+  },
+  {
+   "title": "NextDC rejects Goodman, Digital Realty control push; Albanese urges de-escalation on Cuba; Trump’s Havana attack is all about his legacy",
+   "url": "https://www.afr.com/markets/equity-markets/nextdc-rejects-goodman-digital-realty-control-push-albanese-urges-de-escalation-on-cuba-trump-s-havana-attack-is-all-about-his-legacy-20261229-p61p6q",
+   "section": "markets",
+   "date": "2026-12-29",
+   "codes": [
+    "NXT",
+    "GMG"
+   ]
+  },
+  {
+   "title": "S&P 500 pares early losses, US oil trades below $US80 a barrel",
+   "url": "https://www.afr.com/markets/equity-markets/wall-st-opens-lower-chip-stocks-slump-anew-20261229-p61p3r",
+   "section": "markets",
+   "date": "2026-12-29",
+   "codes": []
+  },
+  {
+   "title": "ASX to extend Santa rally as US-China truce rollover lifts Wall Street",
+   "url": "https://www.afr.com/markets/equity-markets/asx-to-extend-santa-rally-as-us-china-truce-rollover-lifts-wall-street-20261228-p61oz0",
+   "section": "markets",
+   "date": "2026-12-28",
+   "codes": [
+    "SFM"
+   ]
+  },
+  {
+   "title": "‘The P in KPMG now stands for prison’; Bathla plots a comeback; Greg Chappell on wealth, regret and starting over at 45",
+   "url": "https://www.afr.com/markets/equity-markets/the-p-in-kpmg-now-stands-for-prison-bathla-plots-a-comeback-greg-chappell-on-wealth-regret-and-starting-over-at-45-20261228-p61p0a",
+   "section": "markets",
+   "date": "2026-12-28",
+   "codes": []
+  }
+ ],
+ "index": null,
+ "moves": {},
+ "top_movers": []
+}
