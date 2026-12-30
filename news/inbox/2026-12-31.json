@@ -1,8 +1,26 @@
 {
  "schema": "afr-inbox-v1",
  "date": "2026-12-31",
- "collected_at": "2026-12-30T14:37:41+00:00",
+ "collected_at": "2026-12-30T15:34:43+00:00",
  "headlines": [
+  {
+   "title": "Snap to pay near $800m to settle US child-safety claims",
+   "url": "https://www.afr.com/technology/snap-to-pay-near-800m-to-settle-us-child-safety-claims-20261231-p61pfk",
+   "section": "technology",
+   "date": "2026-12-31",
+   "published": "2026-12-30T15:33:53+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$770 million"
+    ],
+    "names": [
+     "Snap",
+     "Snapchat",
+     "AEDT"
+    ]
+   }
+  },
   {
    "title": "Cyber incident leaves MyBudget clients locked out for more than a week",
    "url": "https://www.afr.com/companies/financial-services/cyber-incident-leaves-mybudget-clients-locked-out-for-more-than-a-week-20261230-p61pc8",
@@ -211,14 +229,6 @@
      "Chipmakers"
     ]
    }
-  },
-  {
-   "title": "Cannon-Brookes’ green tower is blazing all night",
-   "url": "https://www.afr.com/property/commercial/why-cannon-brookes-green-tower-is-blazing-all-night-20261229-p61p5p",
-   "section": "property",
-   "date": "2026-12-29",
-   "published": "2026-12-29T09:00:00+00:00",
-   "codes": []
   },
   {
    "title": "Opinion | Cuba is a reminder Australia can’t rely on America forever",
@@ -474,6 +484,13 @@
    "url": "https://www.afr.com/markets/equity-markets/the-p-in-kpmg-now-stands-for-prison-bathla-plots-a-comeback-greg-chappell-on-wealth-regret-and-starting-over-at-45-20261228-p61p0a",
    "section": "markets",
    "date": "2026-12-28",
+   "codes": []
+  },
+  {
+   "title": "Cannon-Brookes’ green tower is blazing all night",
+   "url": "https://www.afr.com/property/commercial/why-cannon-brookes-green-tower-is-blazing-all-night-20261229-p61p5p",
+   "section": "property",
+   "date": "2026-12-29",
    "codes": []
   }
  ],
