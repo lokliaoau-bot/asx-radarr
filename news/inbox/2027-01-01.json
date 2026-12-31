@@ -1,8 +1,30 @@
 {
  "schema": "afr-inbox-v1",
  "date": "2027-01-01",
- "collected_at": "2026-12-31T14:48:04+00:00",
+ "collected_at": "2026-12-31T15:45:37+00:00",
  "headlines": [
+  {
+   "title": "Oil surge dents stocks and bonds into year-end",
+   "url": "https://www.afr.com/markets/equity-markets/oil-surge-dents-stocks-and-bonds-into-year-end-20270101-p61pl8",
+   "section": "markets",
+   "date": "2027-01-01",
+   "published": "2026-12-31T15:24:43+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "6 per cent"
+    ],
+    "names": [
+     "Treasuries",
+     "Middle East",
+     "Federal Reserve",
+     "Brent",
+     "New York Times",
+     "President Donald Trump",
+     "Iran"
+    ]
+   }
+  },
   {
    "title": "Migration battle was foreshadowed in 2006, cabinet records reveal",
    "url": "https://www.afr.com/policy/economy/migration-battle-was-foreshadowed-in-2006-cabinet-records-reveal-20270101-p61o67",
@@ -159,21 +181,6 @@
      "Italy",
      "Milan",
      "Intesa Sanpaolo"
-    ]
-   }
-  },
-  {
-   "title": "Anthropic pulls hidden tracking code after user backlash",
-   "url": "https://www.afr.com/technology/anthropic-pulls-hidden-tracking-code-after-user-backlash-20261231-p61pfu",
-   "section": "technology",
-   "date": "2026-12-31",
-   "published": "2026-12-30T19:07:51+00:00",
-   "codes": [],
-   "hints": {
-    "amounts": [],
-    "names": [
-     "Anthropic",
-     "Claude"
     ]
    }
   },
@@ -354,28 +361,25 @@
    "codes": []
   },
   {
-   "title": "Snap to pay near $800m to settle US child-safety claims",
-   "url": "https://www.afr.com/technology/snap-to-pay-near-800m-to-settle-us-child-safety-claims-20261231-p61pfk",
-   "section": "technology",
-   "date": "2026-12-31",
-   "codes": [],
-   "hints": {
-    "amounts": [
-     "$770 million"
-    ],
-    "names": [
-     "Snap",
-     "Snapchat",
-     "AEDT"
-    ]
-   }
-  },
-  {
    "title": "The 10 wealth questions every couple should ask, from their 20s to 60s",
    "url": "https://www.afr.com/wealth/personal-finance/the-10-wealth-questions-every-couple-should-ask-from-their-20s-to-60s-20261230-p61efw",
    "section": "wealth",
    "date": "2026-12-30",
    "codes": []
+  },
+  {
+   "title": "Anthropic pulls hidden tracking code after user backlash",
+   "url": "https://www.afr.com/technology/anthropic-pulls-hidden-tracking-code-after-user-backlash-20261231-p61pfu",
+   "section": "technology",
+   "date": "2026-12-31",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Anthropic",
+     "Claude"
+    ]
+   }
   },
   {
    "title": "Marks & Spencer hack delivers Woolworths a harsh reality check",
@@ -448,6 +452,23 @@
    "section": "markets",
    "date": "2026-12-29",
    "codes": []
+  },
+  {
+   "title": "Snap to pay near $800m to settle US child-safety claims",
+   "url": "https://www.afr.com/technology/snap-to-pay-near-800m-to-settle-us-child-safety-claims-20261231-p61pfk",
+   "section": "technology",
+   "date": "2026-12-31",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$770 million"
+    ],
+    "names": [
+     "Snap",
+     "Snapchat",
+     "AEDT"
+    ]
+   }
   },
   {
    "title": "Google system breached by hacker who stole Gemini AI code",
