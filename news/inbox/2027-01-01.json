@@ -1,0 +1,480 @@
+{
+ "schema": "afr-inbox-v1",
+ "date": "2027-01-01",
+ "collected_at": "2026-12-31T14:48:04+00:00",
+ "headlines": [
+  {
+   "title": "Migration battle was foreshadowed in 2006, cabinet records reveal",
+   "url": "https://www.afr.com/policy/economy/migration-battle-was-foreshadowed-in-2006-cabinet-records-reveal-20270101-p61o67",
+   "section": "policy",
+   "date": "2027-01-01",
+   "published": "2026-12-31T13:00:00+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Nation",
+     "Labor",
+     "Coalition",
+     "Howard",
+     "Cabinet",
+     "National Archives",
+     "John Howard",
+     "Amanda Vanstone"
+    ]
+   }
+  },
+  {
+   "title": "Developers warn Chinese steel tariffs will push up new home prices",
+   "url": "https://www.afr.com/policy/foreign-affairs/developers-warn-chinese-steel-tariffs-will-push-up-new-home-prices-20261231-p61pby",
+   "section": "policy",
+   "date": "2026-12-31",
+   "published": "2026-12-31T04:24:47+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Chinese",
+     "Albanese",
+     "Christmas",
+     "Oscar Stanley",
+     "Urban Development Institute of Australia"
+    ]
+   }
+  },
+  {
+   "title": "NextDC chair defends $150m bonus plan, says group won’t be ‘stolen’",
+   "url": "https://www.afr.com/technology/nextdc-chair-defends-150m-bonus-plan-says-group-won-t-be-stolen-20261231-p61pi3",
+   "section": "technology",
+   "date": "2026-12-31",
+   "published": "2026-12-31T04:17:49+00:00",
+   "codes": [
+    "NXT",
+    "GMG"
+   ],
+   "hints": {
+    "amounts": [
+     "$150 million",
+     "19.9 per cent"
+    ],
+    "names": [
+     "NextDC",
+     "Doug Flynn",
+     "Flynn",
+     "Goodman Group and Digital Realty",
+     "Digital Realty",
+     "United States-based"
+    ]
+   }
+  },
+  {
+   "title": "CommSec international clients’ IDs stolen in third-party vendor hack",
+   "url": "https://www.afr.com/companies/financial-services/commsec-international-clients-ids-stolen-in-third-party-vendor-hack-20261231-p61phq",
+   "section": "companies",
+   "date": "2026-12-31",
+   "published": "2026-12-31T03:40:38+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Customers of Australia",
+     "CommSec",
+     "Commonwealth Bank-owned CommSec"
+    ]
+   }
+  },
+  {
+   "title": "Woolworths says cyberattack wiped out $1b in sales",
+   "url": "https://www.afr.com/companies/retail/woolworths-says-cyberattack-wiped-out-1b-in-sales-20261231-p61phy",
+   "section": "companies",
+   "date": "2026-12-31",
+   "published": "2026-12-31T00:39:17+00:00",
+   "codes": [
+    "WOW"
+   ],
+   "hints": {
+    "amounts": [
+     "$1 billion",
+     "$860 million"
+    ],
+    "names": [
+     "Woolworths",
+     "Australian"
+    ]
+   }
+  },
+  {
+   "title": "The Fed is gearing up for a fight and is far from done with rates",
+   "url": "https://www.afr.com/chanticleer/the-fed-is-gearing-up-for-a-fight-and-is-far-from-done-with-rates-20261231-p61pgf",
+   "section": "chanticleer",
+   "date": "2026-12-31",
+   "published": "2026-12-31T00:32:27+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Fed",
+     "Stubborn",
+     "US Federal Reserve",
+     "Federal Open Market Committee"
+    ]
+   }
+  },
+  {
+   "title": "ASX limps out of 2026 with weakest gain in four years",
+   "url": "https://www.afr.com/markets/equity-markets/asx-slides-into-year-end-as-miners-banks-drag-20261231-p61pha",
+   "section": "markets",
+   "date": "2026-12-31",
+   "published": "2026-12-30T23:53:47+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "0.9 per cent"
+    ],
+    "names": [
+     "Even",
+     "Santa",
+     "Iran",
+     "S&P"
+    ]
+   }
+  },
+  {
+   "title": "Lendlease takes $100m hit to exit Italy development stake",
+   "url": "https://www.afr.com/companies/infrastructure/lendlease-takes-100m-hit-to-exit-italy-development-stake-20261231-p61ph6",
+   "section": "companies",
+   "date": "2026-12-31",
+   "published": "2026-12-30T23:47:05+00:00",
+   "codes": [
+    "LLC"
+   ],
+   "hints": {
+    "amounts": [
+     "$100 million",
+     "17.6 per cent"
+    ],
+    "names": [
+     "Lendlease",
+     "Milano Santa Giulia North",
+     "Italy",
+     "Milan",
+     "Intesa Sanpaolo"
+    ]
+   }
+  },
+  {
+   "title": "Anthropic pulls hidden tracking code after user backlash",
+   "url": "https://www.afr.com/technology/anthropic-pulls-hidden-tracking-code-after-user-backlash-20261231-p61pfu",
+   "section": "technology",
+   "date": "2026-12-31",
+   "published": "2026-12-30T19:07:51+00:00",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Anthropic",
+     "Claude"
+    ]
+   }
+  },
+  {
+   "title": "Macquarie’s enormous energy market plan a clue to how the wind blows",
+   "url": "https://www.afr.com/chanticleer/macquarie-s-enormous-energy-market-plan-a-clue-to-how-the-wind-blows-20261231-p61p90",
+   "section": "chanticleer",
+   "date": "2026-12-31",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Macquarie",
+     "Silver Doughnut",
+     "Europe",
+     "United States"
+    ]
+   }
+  },
+  {
+   "title": "Trump’s Cuba attack is all about his legacy",
+   "url": "https://www.afr.com/chanticleer/trump-s-cuba-attack-is-all-about-his-legacy-20261229-p61p4k",
+   "section": "chanticleer",
+   "date": "2026-12-29",
+   "codes": []
+  },
+  {
+   "title": "Cyber incident leaves MyBudget clients locked out for more than a week",
+   "url": "https://www.afr.com/companies/financial-services/cyber-incident-leaves-mybudget-clients-locked-out-for-more-than-a-week-20261230-p61pc8",
+   "section": "companies",
+   "date": "2026-12-30",
+   "codes": []
+  },
+  {
+   "title": "Once worth $6b, battery tech hopeful Novonix on brink of collapse",
+   "url": "https://www.afr.com/companies/energy/once-worth-6b-battery-tech-hopeful-novonix-on-brink-of-collapse-20261230-p61pdq",
+   "section": "companies",
+   "date": "2026-12-30",
+   "codes": [
+    "NVX"
+   ]
+  },
+  {
+   "title": "NextDC’s spurned suitors accuse CEO of soliciting their interest",
+   "url": "https://www.afr.com/companies/financial-services/nextdc-s-spurned-suitors-accuse-ceo-of-soliciting-their-interest-20261230-p61pcc",
+   "section": "companies",
+   "date": "2026-12-30",
+   "codes": [
+    "NXT"
+   ]
+  },
+  {
+   "title": "MilkRun leads Woolworths’ slow road back online",
+   "url": "https://www.afr.com/companies/retail/milkrun-leads-woolworths-slow-road-back-online-20261230-p61pbu",
+   "section": "companies",
+   "date": "2026-12-30",
+   "codes": [
+    "WOW"
+   ]
+  },
+  {
+   "title": "Lithium producer IGO caps year of asset sales with $97m tax bill",
+   "url": "https://www.afr.com/companies/mining/lithium-producer-igo-caps-year-of-asset-sales-with-97m-tax-bill-20261230-p61ejt",
+   "section": "companies",
+   "date": "2026-12-30",
+   "codes": [
+    "IGO"
+   ]
+  },
+  {
+   "title": "Flat Boxing Day sales an ominous sign, says Gerry Harvey",
+   "url": "https://www.afr.com/companies/retail/flat-boxing-day-sales-an-ominous-sign-says-gerry-harvey-20261229-p61p0t",
+   "section": "companies",
+   "date": "2026-12-29",
+   "codes": [
+    "HVN"
+   ]
+  },
+  {
+   "title": "Dollar to rebound even as RBA breaks with its global peers",
+   "url": "https://www.afr.com/markets/debt-markets/dollar-to-rebound-even-as-rba-breaks-with-its-global-peers-20261231-p61pb7",
+   "section": "markets",
+   "date": "2026-12-31",
+   "codes": [
+    "BOQ"
+   ],
+   "hints": {
+    "amounts": [
+     "10 per cent"
+    ],
+    "names": [
+     "Reserve Bank of Australia",
+     "Christmas",
+     "Australia"
+    ]
+   }
+  },
+  {
+   "title": "Soros gives control of family office to his non-profit",
+   "url": "https://www.afr.com/companies/financial-services/soros-gives-control-of-family-office-to-his-non-profit-report-says-20261231-p61pfm",
+   "section": "companies",
+   "date": "2026-12-31",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "George Soros",
+     "Times",
+     "Soros Fund Management",
+     "Open Society Foundations",
+     "AEDT",
+     "Quantum Fund Management"
+    ]
+   }
+  },
+  {
+   "title": "ASX Santa rally ends as traders desert real estate stocks",
+   "url": "https://www.afr.com/markets/equity-markets/asx-snaps-santa-rally-as-property-stocks-slump-20261230-p61pbi",
+   "section": "markets",
+   "date": "2026-12-30",
+   "codes": [
+    "SFM"
+   ]
+  },
+  {
+   "title": "Waiting to cut rates could push Australia into a recession",
+   "url": "https://www.afr.com/policy/economy/waiting-to-cut-rates-could-push-australia-into-a-recession-20261231-p61ovd",
+   "section": "policy",
+   "date": "2026-12-31",
+   "codes": [],
+   "hints": {
+    "amounts": [],
+    "names": [
+     "Waiting",
+     "Australia",
+     "Consensus",
+     "Having",
+     "Reserve Bank",
+     "Martin Place"
+    ]
+   }
+  },
+  {
+   "title": "Cuba is a reminder Australia can’t rely on America forever",
+   "url": "https://www.afr.com/policy/foreign-affairs/cuba-is-a-reminder-australia-can-t-rely-on-america-forever-20261229-p61p7u",
+   "section": "policy",
+   "date": "2026-12-29",
+   "codes": []
+  },
+  {
+   "title": "Here’s a radical thought. Why not take NextDC’s suitors at their word?",
+   "url": "https://www.afr.com/markets/equity-markets/here-s-a-radical-thought-why-not-take-nextdc-s-suitors-at-their-word-20261229-p61p6x",
+   "section": "markets",
+   "date": "2026-12-29",
+   "codes": [
+    "NXT"
+   ]
+  },
+  {
+   "title": "The student loan loophole rewarding forgetful expats",
+   "url": "https://www.afr.com/policy/tax-and-super/the-student-loan-loophole-rewarding-forgetful-expats-20261230-p61p96",
+   "section": "policy",
+   "date": "2026-12-30",
+   "codes": []
+  },
+  {
+   "title": "Australia quietly hits China with 45pc steel tariff",
+   "url": "https://www.afr.com/policy/economy/australia-quietly-hits-china-with-45pc-steel-tariff-20261229-p61p0h",
+   "section": "policy",
+   "date": "2026-12-29",
+   "codes": []
+  },
+  {
+   "title": "Albanese calls for de-escalation as DFAT issues Cuba travel ban",
+   "url": "https://www.afr.com/policy/foreign-affairs/albanese-calls-for-de-escalation-as-dfat-issues-cuba-travel-ban-20261229-p61p5i",
+   "section": "policy",
+   "date": "2026-12-29",
+   "codes": []
+  },
+  {
+   "title": "Snap to pay near $800m to settle US child-safety claims",
+   "url": "https://www.afr.com/technology/snap-to-pay-near-800m-to-settle-us-child-safety-claims-20261231-p61pfk",
+   "section": "technology",
+   "date": "2026-12-31",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "$770 million"
+    ],
+    "names": [
+     "Snap",
+     "Snapchat",
+     "AEDT"
+    ]
+   }
+  },
+  {
+   "title": "The 10 wealth questions every couple should ask, from their 20s to 60s",
+   "url": "https://www.afr.com/wealth/personal-finance/the-10-wealth-questions-every-couple-should-ask-from-their-20s-to-60s-20261230-p61efw",
+   "section": "wealth",
+   "date": "2026-12-30",
+   "codes": []
+  },
+  {
+   "title": "Marks & Spencer hack delivers Woolworths a harsh reality check",
+   "url": "https://www.afr.com/chanticleer/marks-and-spencer-hack-delivers-woolworths-a-harsh-reality-check-20261229-p61oz1",
+   "section": "chanticleer",
+   "date": "2026-12-29",
+   "codes": [
+    "WOW"
+   ]
+  },
+  {
+   "title": "EV company Janus pulls trucks off the road after ‘thermal event’",
+   "url": "https://www.afr.com/companies/transport/ev-company-janus-pulls-trucks-off-the-road-after-thermal-event-20261229-p61p89",
+   "section": "companies",
+   "date": "2026-12-29",
+   "codes": [
+    "JNS"
+   ]
+  },
+  {
+   "title": "ASX to fall, Wall Street closes lower on prospect for higher rates",
+   "url": "https://www.afr.com/markets/equity-markets/asx-futures-slip-wall-street-weakens-into-year-end-20261231-p61pfo",
+   "section": "markets",
+   "date": "2026-12-31",
+   "codes": [],
+   "hints": {
+    "amounts": [
+     "0.9 per cent",
+     "0.8 per cent",
+     "1 per cent",
+     "0.6 per cent",
+     "0.4 per cent"
+    ],
+    "names": [
+     "US Federal Reserve",
+     "S&P",
+     "Nasdaq Composite",
+     "Dow Jones",
+     "Australian"
+    ]
+   }
+  },
+  {
+   "title": "Wall St slips with AI in focus after Google hack",
+   "url": "https://www.afr.com/markets/equity-markets/wall-street-churns-us-bonds-fall-as-fed-minutes-awaited-20261230-p61pa9",
+   "section": "markets",
+   "date": "2026-12-30",
+   "codes": []
+  },
+  {
+   "title": "ASX defensive stocks lead rally and rare earths jump",
+   "url": "https://www.afr.com/markets/equity-markets/asx-opens-higher-to-extend-santa-rally-but-janus-electric-dives-20261229-p61p5d",
+   "section": "markets",
+   "date": "2026-12-29",
+   "codes": []
+  },
+  {
+   "title": "NextDC rejects Goodman, Digital Realty control push; Albanese urges de-escalation on Cuba; Trump’s Havana attack is all about his legacy",
+   "url": "https://www.afr.com/markets/equity-markets/nextdc-rejects-goodman-digital-realty-control-push-albanese-urges-de-escalation-on-cuba-trump-s-havana-attack-is-all-about-his-legacy-20261229-p61p6q",
+   "section": "markets",
+   "date": "2026-12-29",
+   "codes": [
+    "NXT",
+    "GMG"
+   ]
+  },
+  {
+   "title": "S&P 500 pares early losses, US oil trades below $US80 a barrel",
+   "url": "https://www.afr.com/markets/equity-markets/wall-st-opens-lower-chip-stocks-slump-anew-20261229-p61p3r",
+   "section": "markets",
+   "date": "2026-12-29",
+   "codes": []
+  },
+  {
+   "title": "Google system breached by hacker who stole Gemini AI code",
+   "url": "https://www.afr.com/technology/google-system-breached-by-hacker-who-stole-gemini-ai-code-20261230-p61pab",
+   "section": "technology",
+   "date": "2026-12-30",
+   "codes": []
+  },
+  {
+   "title": "NextDC rejects Goodman, Digital Realty control push",
+   "url": "https://www.afr.com/technology/nextdc-rejects-goodman-digital-reality-takeover-20261229-p61p4u",
+   "section": "technology",
+   "date": "2026-12-29",
+   "codes": [
+    "NXT",
+    "GMG"
+   ]
+  },
+  {
+   "title": "Cannon-Brookes’ green tower is blazing all night",
+   "url": "https://www.afr.com/property/commercial/why-cannon-brookes-green-tower-is-blazing-all-night-20261229-p61p5p",
+   "section": "property",
+   "date": "2026-12-29",
+   "codes": []
+  }
+ ],
+ "index": null,
+ "moves": {},
+ "top_movers": []
+}
